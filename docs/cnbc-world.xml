@@ -4,8 +4,15 @@
     <title>CNBC World</title>
     <link>https://www.cnbc.com/id/100727362/device/rss/rss.html</link>
     <description>RSS feed for CNBC World</description>
-    <lastBuildDate>Sun, 29 Nov 2026 02:47:08 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:27:46 GMT</lastBuildDate>
     
+    <item>
+      <title>Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington</title>
+      <link>https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html</link>
+      <pubDate>Sun, 29 Nov 2026 09:49:53 GMT</pubDate>
+      <description>Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez&apos;s eight years in power to an end.</description>
+    </item>
+  
     <item>
       <title>The Iran war could shatter rising expectations of surplus oil supply in coming months</title>
       <link>https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html</link>
@@ -14,24 +21,17 @@
     </item>
   
     <item>
-      <title>Spain’s election could pull Madrid closer to Trump’s Washington</title>
-      <link>https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html</link>
-      <pubDate>Fri, 27 Nov 2026 13:00:42 GMT</pubDate>
-      <description>Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez&apos;s eight years in power to an end.</description>
+      <title>K-beauty’s global boom draws investors — but can the growth last?</title>
+      <link>https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html</link>
+      <pubDate>Sun, 29 Nov 2026 06:00:02 GMT</pubDate>
+      <description>From snail mucin to salmon DNA, K-beauty has become a global superstar, and U.S. investors are testing whether the viral boom is worth cashing in on.</description>
     </item>
   
     <item>
-      <title>Saudi Arabia shifts Vision 2030 spending amid economic and security pressure</title>
-      <link>https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html</link>
-      <pubDate>Sat, 28 Nov 2026 06:00:01 GMT</pubDate>
-      <description>The Kingdom is moving from &quot;spending and delivery at any cost&quot; to &quot;spending and delivery at the right cost,&quot; Economic Minister Faisal Alibrahim told CNBC.</description>
-    </item>
-  
-    <item>
-      <title>Africa’s richest man is taking his mega-refinery public in a blockbuster IPO</title>
-      <link>https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html</link>
-      <pubDate>Sat, 28 Nov 2026 06:00:01 GMT</pubDate>
-      <description>Dangote Refinery’s IPO could value the company at about $47 billion, in what is expected to be Africa’s biggest stock market listing.</description>
+      <title>AI is tackling one of healthcare’s least glamorous problems: The staff rota</title>
+      <link>https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html</link>
+      <pubDate>Sun, 29 Nov 2026 06:00:02 GMT</pubDate>
+      <description>Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.</description>
     </item>
   
     <item>
@@ -47,6 +47,20 @@
       <link>https://www.cnbc.com/2026/11/26/dennys-jensen-huang-nvidia.html</link>
       <pubDate>Thu, 26 Nov 2026 03:13:43 GMT</pubDate>
       <description>Denny&apos;s reaffirmed its longstanding ties with Jensen Huang following his return as Nvidia CEO, revealing that a plaque had been restored.</description>
+    </item>
+  
+    <item>
+      <title>Saudi Arabia shifts Vision 2030 spending amid economic and security pressure</title>
+      <link>https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html</link>
+      <pubDate>Sat, 28 Nov 2026 06:00:01 GMT</pubDate>
+      <description>The Kingdom is moving from &quot;spending and delivery at any cost&quot; to &quot;spending and delivery at the right cost,&quot; Economic Minister Faisal Alibrahim told CNBC.</description>
+    </item>
+  
+    <item>
+      <title>Africa’s richest man is taking his mega-refinery public in a blockbuster IPO</title>
+      <link>https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html</link>
+      <pubDate>Sat, 28 Nov 2026 06:00:01 GMT</pubDate>
+      <description>Dangote Refinery’s IPO could value the company at about $47 billion, in what is expected to be Africa’s biggest stock market listing.</description>
     </item>
   
     <item>
@@ -96,20 +110,6 @@
       <link>https://www.cnbc.com/2026/11/27/eu-budget-2028-2034-deadlock.html</link>
       <pubDate>Fri, 27 Nov 2026 14:12:55 GMT</pubDate>
       <description>EU leaders failed to break a deadlock over the bloc’s budget, with talks set to resume in December as a key deadline looms.</description>
-    </item>
-  
-    <item>
-      <title>Rheinmetall reins in growth ambitions as Europe&apos;s rearmament boom hits hurdles</title>
-      <link>https://www.cnbc.com/2026/11/27/rheinmetall-stock-cmd-guidance-sales.html</link>
-      <pubDate>Fri, 27 Nov 2026 13:08:07 GMT</pubDate>
-      <description>The German arms maker vows a &quot;more prudent approch&quot; to forecast sales of tanks and ammunition.</description>
-    </item>
-  
-    <item>
-      <title>Robots could be doing household chores in just 1-2 years, Chinese EV firm says</title>
-      <link>https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html</link>
-      <pubDate>Thu, 26 Nov 2026 07:30:11 GMT</pubDate>
-      <description>Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday.</description>
     </item>
   
   </channel>
