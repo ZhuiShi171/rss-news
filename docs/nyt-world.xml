@@ -4,12 +4,21 @@
     <title>NYT World</title>
     <link>https://rss.nytimes.com/services/xml/rss/nyt/World.xml</link>
     <description>RSS feed for NYT World</description>
-    <lastBuildDate>Sun, 29 Nov 2026 19:30:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:34:20 GMT</lastBuildDate>
     
     <item>
-      <title>Live Updates: Polls Close After High Turnout in Spanish Elections</title>
-      <link>https://www.nytimes.com/live/2026/11/29/world/spain-election-results</link>
-      <pubDate>Sun, 29 Nov 2026 19:24:23 +0000</pubDate>
+      <title>Pedro Sánchez Loses Re-Election in Spain to Conservatives</title>
+      <link>https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html</link>
+      <pubDate>Mon, 30 Nov 2026 00:35:26 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>What to Know About Rodrigo Duterte’s Trial at the I.C.C.</title>
+      <link>https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html</link>
+      <pubDate>Sun, 29 Nov 2026 20:30:06 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -18,16 +27,7 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>Record Gold Prices Are Fueling Deadly Disease Outbreaks</title>
       <link>https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html</link>
-      <pubDate>Sun, 29 Nov 2026 19:23:38 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
-    </item>
-  
-    <item>
-      <title>Spain’s Far Right Could Break Through in Elections on Sunday: What to Know</title>
-      <link>https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html</link>
-      <pubDate>Sun, 29 Nov 2026 18:18:40 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 19:23:39 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -52,9 +52,9 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?</title>
+      <title>Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?</title>
       <link>https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html</link>
-      <pubDate>Sun, 29 Nov 2026 08:49:36 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 01:26:58 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -106,7 +106,7 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election</title>
       <link>https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html</link>
-      <pubDate>Sat, 28 Nov 2026 15:39:19 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 15:39:20 +0000</pubDate>
       <description>The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory.</description>
     </item>
   
@@ -125,9 +125,9 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>Here’s the latest.</title>
-      <link>https://www.nytimes.com/live/2026/11/29/world/spain-election-results/heres-the-latest</link>
-      <pubDate>Sun, 29 Nov 2026 19:19:55 +0000</pubDate>
+      <title>Who is Santiago Abascal, the far-right leader who could join a new conservative government?</title>
+      <link>https://www.nytimes.com/live/2026/11/29/world/spain-election-results/who-is-santiago-abascal</link>
+      <pubDate>Sun, 29 Nov 2026 22:57:23 +0000</pubDate>
       <description></description>
     </item>
   
