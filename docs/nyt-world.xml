@@ -4,12 +4,84 @@
     <title>NYT World</title>
     <link>https://rss.nytimes.com/services/xml/rss/nyt/World.xml</link>
     <description>RSS feed for NYT World</description>
-    <lastBuildDate>Wed, 02 Dec 2026 13:32:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:16:41 GMT</lastBuildDate>
     
     <item>
-      <title>A Mix of Sorrow, Anger and Cheer as Filipinos Watch Duterte’s Trial</title>
+      <title>Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.</title>
+      <link>https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html</link>
+      <pubDate>Thu, 03 Dec 2026 13:48:12 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu</title>
+      <link>https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html</link>
+      <pubDate>Thu, 03 Dec 2026 15:51:24 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Modi Reasserts Grip on Power in India After Months of Struggle</title>
+      <link>https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html</link>
+      <pubDate>Thu, 03 Dec 2026 15:37:40 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea</title>
+      <link>https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html</link>
+      <pubDate>Thu, 03 Dec 2026 15:18:17 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station</title>
+      <link>https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html</link>
+      <pubDate>Thu, 03 Dec 2026 15:29:50 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Russian Strikes, Including on Opera House, Kill Civilians in Kyiv</title>
+      <link>https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html</link>
+      <pubDate>Thu, 03 Dec 2026 14:43:54 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Harry and Meghan Are Denied Taxpayer-Funded Security Once More</title>
+      <link>https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html</link>
+      <pubDate>Thu, 03 Dec 2026 15:05:50 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis</title>
+      <link>https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html</link>
+      <pubDate>Thu, 03 Dec 2026 15:29:46 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial</title>
       <link>https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html</link>
-      <pubDate>Wed, 02 Dec 2026 10:04:13 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 14:37:06 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -18,117 +90,45 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>Ukraine Women Raped by Russian Soldiers Seek Justice</title>
       <link>https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html</link>
-      <pubDate>Wed, 02 Dec 2026 13:29:38 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 14:28:58 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Spanish Police Ask to Investigate Pedro Sánchez</title>
+      <link>https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html</link>
+      <pubDate>Thu, 03 Dec 2026 07:33:10 +0000</pubDate>
+      <description>Critics of Pedro Sánchez, Spain’s caretaker prime minister, have long accused his allies of graft. On Wednesday, he faced direct allegations himself for the first time. His office declined to comment.</description>
+    </item>
+  
+    <item>
+      <title>Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets</title>
+      <link>https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html</link>
+      <pubDate>Wed, 02 Dec 2026 18:23:29 +0000</pubDate>
+      <description>Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.</description>
     </item>
   
     <item>
       <title>As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets</title>
       <link>https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html</link>
-      <pubDate>Wed, 02 Dec 2026 05:01:07 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <pubDate>Wed, 02 Dec 2026 18:37:30 +0000</pubDate>
+      <description>With the far right close to ruling a German state for the first time since 1945, officials are making it harder for its leaders to obstruct investigations into extremism.</description>
     </item>
   
     <item>
-      <title>The Indiana Trucker Documenting Life as a Wife Under the Taliban</title>
-      <link>https://www.nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html</link>
-      <pubDate>Wed, 02 Dec 2026 10:32:07 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <title>Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee</title>
+      <link>https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html</link>
+      <pubDate>Wed, 02 Dec 2026 19:12:16 +0000</pubDate>
+      <description>The rare upheaval threatens to embroil the normally staid committee in politics and tarnish its reputation.</description>
     </item>
   
     <item>
-      <title>How Iceland Raced to Save Sailors From a Disaster in Icy Waters</title>
-      <link>https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html</link>
-      <pubDate>Wed, 02 Dec 2026 11:43:45 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
-    </item>
-  
-    <item>
-      <title>Israel’s Eisenkot Poised to Form New Government Without Netanyahu</title>
-      <link>https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html</link>
-      <pubDate>Wed, 02 Dec 2026 05:11:23 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
-    </item>
-  
-    <item>
-      <title>Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift</title>
-      <link>https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html</link>
-      <pubDate>Wed, 02 Dec 2026 10:03:13 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
-    </item>
-  
-    <item>
-      <title>What Did North Korea’s Kim Jong-un Get in Beijing?</title>
-      <link>https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html</link>
-      <pubDate>Tue, 01 Dec 2026 15:06:26 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
-    </item>
-  
-    <item>
-      <title>With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant</title>
-      <link>https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html</link>
-      <pubDate>Wed, 02 Dec 2026 10:03:05 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
-    </item>
-  
-    <item>
-      <title>What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?</title>
-      <link>https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html</link>
-      <pubDate>Wed, 02 Dec 2026 06:19:42 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
-    </item>
-  
-    <item>
-      <title>Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says</title>
-      <link>https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html</link>
-      <pubDate>Wed, 02 Dec 2026 03:34:40 +0000</pubDate>
-      <description>A United Nations report suggests that in Israel’s conflict with the militant group Hezbollah, both sides may have acted unlawfully. Israel denounced the claims against it.</description>
-    </item>
-  
-    <item>
-      <title>Plan to Transform India’s Parliament Passes Its First Test</title>
-      <link>https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html</link>
-      <pubDate>Wed, 02 Dec 2026 03:08:55 +0000</pubDate>
-      <description>The bill, the biggest overhaul in half a century, would enlarge the lower house of the legislature and allocate one-third of seats to women.</description>
-    </item>
-  
-    <item>
-      <title>Ukraine Tests Limits of Law With Strikes on Distant Russian Ships</title>
-      <link>https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html</link>
-      <pubDate>Tue, 01 Dec 2026 10:12:31 +0000</pubDate>
-      <description>Allies have expressed concern as attacks in the Mediterranean and Baltic Seas have risked affecting European countries.</description>
-    </item>
-  
-    <item>
-      <title>As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It</title>
-      <link>https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html</link>
-      <pubDate>Tue, 01 Dec 2026 10:00:51 +0000</pubDate>
-      <description>The United States wants major changes to the International Criminal Court. Defenders argue that making concessions to American demands could undermine the global justice system.</description>
-    </item>
-  
-    <item>
-      <title>Review: Even With a Blazing Rosamund Pike, ‘Inter Alia’ Misfires</title>
-      <link>https://www.nytimes.com/2026/12/01/theater/inter-alia-review-rosamund-pike.html</link>
-      <pubDate>Wed, 02 Dec 2026 04:30:05 +0000</pubDate>
-      <description>In this loud but inert London transfer, the actress plays a judge who, outside her courtroom, must contend with accusations against her son.</description>
+      <title>Leo Reich Says Gen Z Has No Real Problems (and That’s Hilarious)</title>
+      <link>https://www.nytimes.com/2026/12/03/arts/television/leo-reich-it-gets-worse.html</link>
+      <pubDate>Thu, 03 Dec 2026 10:03:44 +0000</pubDate>
+      <description>“It Gets Worse,” the British comedian’s six-episode series on Paramount+, is about three 20-somethings who — despite what they feel — are totally fine.</description>
     </item>
   
   </channel>
