@@ -4,8 +4,17 @@
     <title>NYT World</title>
     <link>https://rss.nytimes.com/services/xml/rss/nyt/World.xml</link>
     <description>RSS feed for NYT World</description>
-    <lastBuildDate>Fri, 04 Dec 2026 17:49:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:37:27 GMT</lastBuildDate>
     
+    <item>
+      <title>Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week</title>
+      <link>https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html</link>
+      <pubDate>Fri, 04 Dec 2026 17:47:34 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
     <item>
       <title>Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports</title>
       <link>https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html</link>
@@ -25,18 +34,18 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>Israel Says It Killed Armed Militants in Southern Syria</title>
-      <link>https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html</link>
-      <pubDate>Fri, 04 Dec 2026 17:28:55 +0000</pubDate>
+      <title>Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions</title>
+      <link>https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html</link>
+      <pubDate>Fri, 04 Dec 2026 22:41:13 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions</title>
-      <link>https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html</link>
-      <pubDate>Fri, 04 Dec 2026 17:37:19 +0000</pubDate>
+      <title>Israel Says It Killed Armed Militants in Southern Syria</title>
+      <link>https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html</link>
+      <pubDate>Fri, 04 Dec 2026 17:28:55 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -72,7 +81,7 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say</title>
       <link>https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html</link>
-      <pubDate>Fri, 04 Dec 2026 17:24:43 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 18:14:41 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -91,9 +100,7 @@ Please enable JS and disable any ad blocker</description>
       <title>Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.</title>
       <link>https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html</link>
       <pubDate>Fri, 04 Dec 2026 16:14:24 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.</description>
     </item>
   
     <item>
@@ -118,17 +125,10 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>Modi Reasserts Grip on Power in India After Months of Struggle</title>
-      <link>https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html</link>
-      <pubDate>Thu, 03 Dec 2026 15:37:40 +0000</pubDate>
-      <description>Prime Minister Narendra Modi of India has the path to a bigger Parliament he wanted, conquering an opposition that had gained momentum from widespread youth protests.</description>
-    </item>
-  
-    <item>
-      <title>Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week</title>
-      <link>https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html</link>
-      <pubDate>Fri, 04 Dec 2026 17:47:34 +0000</pubDate>
-      <description>Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party.</description>
+      <title>Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say</title>
+      <link>https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html</link>
+      <pubDate>Sat, 05 Dec 2026 00:28:50 +0000</pubDate>
+      <description>Security services in Balochistan province launched a rescue operation after the assault, which underscored the security challenges facing companies operating in the mineral-rich province.</description>
     </item>
   
   </channel>
