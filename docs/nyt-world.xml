@@ -4,8 +4,26 @@
     <title>NYT World</title>
     <link>https://rss.nytimes.com/services/xml/rss/nyt/World.xml</link>
     <description>RSS feed for NYT World</description>
-    <lastBuildDate>Sun, 06 Dec 2026 15:11:42 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 22:26:20 GMT</lastBuildDate>
     
+    <item>
+      <title>Live Updates: Gadi Eisenkot Says He Is Ready to Form Government in Israel</title>
+      <link>https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government</link>
+      <pubDate>Sun, 06 Dec 2026 22:11:15 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Yemen’s Houthis Hit Saudi Skyscraper in Riyadh</title>
+      <link>https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html</link>
+      <pubDate>Sun, 06 Dec 2026 20:37:49 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
     <item>
       <title>This Bar Cards Those Who Look Underage. Under 55, That Is.</title>
       <link>https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html</link>
@@ -16,9 +34,9 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>Israel’s Eisenkot Pushes to Form a Government as Deadline Looms</title>
-      <link>https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html</link>
-      <pubDate>Sun, 06 Dec 2026 15:05:08 +0000</pubDate>
+      <title>Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge</title>
+      <link>https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html</link>
+      <pubDate>Sun, 06 Dec 2026 21:15:58 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -46,15 +64,6 @@ Please enable JS and disable any ad blocker</description>
       <title>Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says</title>
       <link>https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html</link>
       <pubDate>Sat, 05 Dec 2026 23:31:49 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
-    </item>
-  
-    <item>
-      <title>Why Gambia’s Unique Marble Voting System Faces an Uncertain Future</title>
-      <link>https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html</link>
-      <pubDate>Sat, 05 Dec 2026 13:23:06 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -91,9 +100,7 @@ Please enable JS and disable any ad blocker</description>
       <title>Sudan’s War Looms Over the Race to Lead the United Nations</title>
       <link>https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html</link>
       <pubDate>Sat, 05 Dec 2026 05:01:19 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.</description>
     </item>
   
     <item>
@@ -118,17 +125,10 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports</title>
-      <link>https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html</link>
-      <pubDate>Fri, 04 Dec 2026 11:19:33 +0000</pubDate>
-      <description>Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.</description>
-    </item>
-  
-    <item>
-      <title>El Niño Is Weakening a Key Natural Defense Against Warming</title>
-      <link>https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html</link>
-      <pubDate>Sun, 06 Dec 2026 10:02:14 +0000</pubDate>
-      <description>Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.</description>
+      <title>Breaking Ukraine’s Will</title>
+      <link>https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html</link>
+      <pubDate>Sun, 06 Dec 2026 20:41:31 +0000</pubDate>
+      <description>Once relatively safe, Kyiv and other big cities are being hammered as stalled Russian forces try to break civilian morale and shatter the country’s economy.</description>
     </item>
   
   </channel>
