@@ -4,13 +4,90 @@
     <title>CNBC World</title>
     <link>https://www.cnbc.com/id/100727362/device/rss/rss.html</link>
     <description>RSS feed for CNBC World</description>
-    <lastBuildDate>Sat, 12 Dec 2026 03:36:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 19:16:27 GMT</lastBuildDate>
     
     <item>
       <title>Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens</title>
       <link>https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html</link>
       <pubDate>Fri, 11 Dec 2026 22:29:18 GMT</pubDate>
       <description>Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.</description>
+    </item>
+  
+    <item>
+      <title>Senate passes funding bill, averting government shutdown with hours to spare</title>
+      <link>https://www.cnbc.com/2026/12/11/government-shutdown-senate.html</link>
+      <pubDate>Sat, 12 Dec 2026 02:05:02 GMT</pubDate>
+      <description>The government funding bill will extend funding at current levels through March 2027.</description>
+    </item>
+  
+    <item>
+      <title>Trump&apos;s approval rating on inflation just hit a new all-time low, CNBC survey shows</title>
+      <link>https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html</link>
+      <pubDate>Sat, 12 Dec 2026 13:01:01 GMT</pubDate>
+      <description>CNBC&apos;s All-America Economic Survey found voter approval of Trump&apos;s handling of inflation and the cost of living fell to a record low.</description>
+    </item>
+  
+    <item>
+      <title>&apos;Not a glass-half-empty market&apos;: Pimco sees fixed income ETFs as key tool for fighting volatility</title>
+      <link>https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html</link>
+      <pubDate>Sat, 12 Dec 2026 16:00:01 GMT</pubDate>
+      <description>High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco&apos;s Jerome Schneider.</description>
+    </item>
+  
+    <item>
+      <title>From sports combos to election contracts, here’s where Kalshi’s big block trades happen</title>
+      <link>https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html</link>
+      <pubDate>Sat, 12 Dec 2026 16:28:45 GMT</pubDate>
+      <description>CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.</description>
+    </item>
+  
+    <item>
+      <title>Europe is betting on homegrown energy startups to power its AI ambitions</title>
+      <link>https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html</link>
+      <pubDate>Sat, 12 Dec 2026 06:00:01 GMT</pubDate>
+      <description>European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.</description>
+    </item>
+  
+    <item>
+      <title>A pro-business mayor is shaking up France’s presidential race</title>
+      <link>https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html</link>
+      <pubDate>Sat, 12 Dec 2026 11:17:34 GMT</pubDate>
+      <description>David Lisnard wants to take an &quot;Elon Musk-like axe to the French state.&quot;</description>
+    </item>
+  
+    <item>
+      <title>16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day</title>
+      <link>https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html</link>
+      <pubDate>Sat, 12 Dec 2026 13:00:01 GMT</pubDate>
+      <description>AI can make it easier to start a business and harder to stay ahead. Evan Coxon, a teenager in Boise, Idaho, knows this firsthand.</description>
+    </item>
+  
+    <item>
+      <title>Forward-deployed engineers: The six-figure AI job companies can’t fill</title>
+      <link>https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html</link>
+      <pubDate>Fri, 11 Dec 2026 06:00:01 GMT</pubDate>
+      <description>Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.</description>
+    </item>
+  
+    <item>
+      <title>I’m an overscheduled parent. Here&apos;s how I vibe coded the family app I never knew I needed</title>
+      <link>https://www.cnbc.com/make-it/2026/12/10/vibe-coding-family-scheduling-app.html</link>
+      <pubDate>Thu, 10 Dec 2026 12:00:01 GMT</pubDate>
+      <description>I created a family organizer with calendars, reminders, voice notes and security checks. It&apos;s been a game changer, unexpectedly.</description>
+    </item>
+  
+    <item>
+      <title>Quantumania: How quantum computers work and why they could threaten digital security</title>
+      <link>https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html</link>
+      <pubDate>Fri, 11 Dec 2026 06:02:14 GMT</pubDate>
+      <description>Here&apos;s how quantum computers could break some of today&apos;s encryption and why AI discoveries are prompting companies to upgrade their digital defenses.</description>
+    </item>
+  
+    <item>
+      <title>Default risk: Private credit&apos;s $107 billion refinancing test looms as interest rates climb</title>
+      <link>https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html</link>
+      <pubDate>Fri, 11 Dec 2026 12:03:29 GMT</pubDate>
+      <description>About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.</description>
     </item>
   
     <item>
@@ -32,83 +109,6 @@
       <link>https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html</link>
       <pubDate>Fri, 11 Dec 2026 20:23:20 GMT</pubDate>
       <description>A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.</description>
-    </item>
-  
-    <item>
-      <title>Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates</title>
-      <link>https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html</link>
-      <pubDate>Fri, 11 Dec 2026 15:29:07 GMT</pubDate>
-      <description>The warning from Microsoft&apos;s co-founder comes as more leaders in the tech industry propose AI regulation.</description>
-    </item>
-  
-    <item>
-      <title>FDA approves Eli Lilly&apos;s Foundayo pill for Type 2 diabetes, expanding use beyond obesity</title>
-      <link>https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html</link>
-      <pubDate>Fri, 11 Dec 2026 21:43:24 GMT</pubDate>
-      <description>The agency first cleared Foundayo for weight management in April.</description>
-    </item>
-  
-    <item>
-      <title>On an otherwise quiet Friday for stocks, someone is buying &apos;Armageddon&apos; calls on VIX</title>
-      <link>https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html</link>
-      <pubDate>Fri, 11 Dec 2026 20:15:33 GMT</pubDate>
-      <description>A options trader placed a low probability bet that the VIX will make a record high in February</description>
-    </item>
-  
-    <item>
-      <title>Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada</title>
-      <link>https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html</link>
-      <pubDate>Sat, 12 Dec 2026 00:45:12 GMT</pubDate>
-      <description>A Supreme Court ruling could affect the Trump administration&apos;s maneuvers to keep appointees without Senate approval in charge of U.S. attorneys&apos; offices.</description>
-    </item>
-  
-    <item>
-      <title>Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine</title>
-      <link>https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html</link>
-      <pubDate>Fri, 11 Dec 2026 18:05:32 GMT</pubDate>
-      <description>President Donald Trump said that in a conversation with Russian leader Vladimir Putin they finalized details of a 3,404-person prisoner exchange with Ukraine.</description>
-    </item>
-  
-    <item>
-      <title>Quantumania: How quantum computers work and why they could threaten digital security</title>
-      <link>https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html</link>
-      <pubDate>Fri, 11 Dec 2026 06:02:14 GMT</pubDate>
-      <description>Here&apos;s how quantum computers could break some of today&apos;s encryption and why AI discoveries are prompting companies to upgrade their digital defenses.</description>
-    </item>
-  
-    <item>
-      <title>Forward-deployed engineers: The six-figure AI job companies can’t fill</title>
-      <link>https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html</link>
-      <pubDate>Fri, 11 Dec 2026 06:00:01 GMT</pubDate>
-      <description>Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.</description>
-    </item>
-  
-    <item>
-      <title>I’m an overscheduled parent. Here&apos;s how I vibe coded the family app I never knew I needed</title>
-      <link>https://www.cnbc.com/make-it/2026/12/10/vibe-coding-family-scheduling-app.html</link>
-      <pubDate>Thu, 10 Dec 2026 12:00:01 GMT</pubDate>
-      <description>I created a family organizer with calendars, reminders, voice notes and security checks. It&apos;s been a game changer, unexpectedly.</description>
-    </item>
-  
-    <item>
-      <title>OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model</title>
-      <link>https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html</link>
-      <pubDate>Fri, 11 Dec 2026 19:00:01 GMT</pubDate>
-      <description>OpenAI&apos;s latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.</description>
-    </item>
-  
-    <item>
-      <title>Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups</title>
-      <link>https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html</link>
-      <pubDate>Fri, 11 Dec 2026 23:39:15 GMT</pubDate>
-      <description>Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.</description>
-    </item>
-  
-    <item>
-      <title>Who is Gadi Eisenkot, Israel’s new prime minister?</title>
-      <link>https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html</link>
-      <pubDate>Fri, 11 Dec 2026 14:28:19 GMT</pubDate>
-      <description>Former military chief Gadi Eisenkot is Israel’s new prime minister, replacing Benjamin Netanyahu after a narrow Knesset vote.</description>
     </item>
   
   </channel>
