@@ -4,12 +4,12 @@
     <title>NYT World</title>
     <link>https://rss.nytimes.com/services/xml/rss/nyt/World.xml</link>
     <description>RSS feed for NYT World</description>
-    <lastBuildDate>Sat, 12 Dec 2026 19:16:22 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:04:40 GMT</lastBuildDate>
     
     <item>
-      <title>Live Updates: At Least 11 Killed in Blasts at Serbian Explosives Plant</title>
-      <link>https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion</link>
-      <pubDate>Sat, 12 Dec 2026 18:38:49 +0000</pubDate>
+      <title>Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds</title>
+      <link>https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html</link>
+      <pubDate>Sat, 12 Dec 2026 19:41:31 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -18,7 +18,16 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>He Helped Topple Maduro. A Giant Oil Deal Was His Reward.</title>
       <link>https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html</link>
-      <pubDate>Sat, 12 Dec 2026 03:58:55 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 22:40:27 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Canada and India Reach Sweeping Trade Deal</title>
+      <link>https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html</link>
+      <pubDate>Sat, 12 Dec 2026 23:22:38 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -63,7 +72,7 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>Belgian Prime Minister Resigns as Budget Woes Topple Government</title>
       <link>https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html</link>
-      <pubDate>Sat, 12 Dec 2026 17:38:53 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 17:38:54 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -91,9 +100,7 @@ Please enable JS and disable any ad blocker</description>
       <title>Trump and Putin Announce Holiday Cease-Fire in Ukraine War</title>
       <link>https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html</link>
       <pubDate>Fri, 11 Dec 2026 21:05:26 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.</description>
     </item>
   
     <item>
@@ -118,17 +125,10 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know</title>
-      <link>https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html</link>
-      <pubDate>Fri, 11 Dec 2026 20:48:57 +0000</pubDate>
-      <description>Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.</description>
-    </item>
-  
-    <item>
-      <title>Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows</title>
-      <link>https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html</link>
-      <pubDate>Sat, 12 Dec 2026 18:38:47 +0000</pubDate>
-      <description>Serbia has long been allied with Russia, but it’s arms makers still sold to the Ukrainian military through intermediaries, the audit showed.</description>
+      <title>For Teenage Hero of Bondi, a Year of Recovery and Rediscovery</title>
+      <link>https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html</link>
+      <pubDate>Sun, 13 Dec 2026 07:06:34 +0000</pubDate>
+      <description>Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.</description>
     </item>
   
   </channel>
