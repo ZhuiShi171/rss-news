@@ -4,26 +4,8 @@
     <title>NYT World</title>
     <link>https://rss.nytimes.com/services/xml/rss/nyt/World.xml</link>
     <description>RSS feed for NYT World</description>
-    <lastBuildDate>Wed, 16 Dec 2026 16:13:19 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:10:15 GMT</lastBuildDate>
     
-    <item>
-      <title>On Trump’s G20 Stage, Europe Remained in the Wings</title>
-      <link>https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html</link>
-      <pubDate>Wed, 16 Dec 2026 10:11:10 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
-    </item>
-  
-    <item>
-      <title>Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms</title>
-      <link>https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html</link>
-      <pubDate>Tue, 15 Dec 2026 16:29:07 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
-    </item>
-  
     <item>
       <title>Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis</title>
       <link>https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html</link>
@@ -43,9 +25,54 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
+      <title>Thousands Flee by Sea as Haiti Gang Raid Unravels</title>
+      <link>https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html</link>
+      <pubDate>Wed, 16 Dec 2026 20:51:08 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>On Trump’s G20 Stage, Europe Remained in the Wings</title>
+      <link>https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html</link>
+      <pubDate>Wed, 16 Dec 2026 10:11:10 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>German Far Right, in First Move Since Taking Power, Targets Public TV</title>
+      <link>https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html</link>
+      <pubDate>Wed, 16 Dec 2026 19:45:25 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Why Are El Salvador’s Troops Fighting Gangs in Haiti?</title>
+      <link>https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html</link>
+      <pubDate>Wed, 16 Dec 2026 19:04:18 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says</title>
+      <link>https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html</link>
+      <pubDate>Wed, 16 Dec 2026 21:15:50 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
       <title>Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap</title>
       <link>https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html</link>
-      <pubDate>Wed, 16 Dec 2026 15:38:52 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 21:23:32 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -54,7 +81,16 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>UK Announces New Household Fee for BBC as Viewers Head Elsewhere</title>
       <link>https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html</link>
-      <pubDate>Wed, 16 Dec 2026 14:44:02 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 14:44:03 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms</title>
+      <link>https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html</link>
+      <pubDate>Tue, 15 Dec 2026 16:29:07 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -63,72 +99,36 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>The U.S. Takeover of Cuba’s Economy Has Already Begun</title>
       <link>https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html</link>
-      <pubDate>Wed, 16 Dec 2026 14:13:20 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <pubDate>Wed, 16 Dec 2026 20:51:12 +0000</pubDate>
+      <description>The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution.</description>
     </item>
   
     <item>
       <title>Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists</title>
       <link>https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html</link>
-      <pubDate>Wed, 16 Dec 2026 13:32:31 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <pubDate>Wed, 16 Dec 2026 18:34:08 +0000</pubDate>
+      <description>Tommy Robinson, an anti-immigrant agitator whose real name is Stephen Yaxley-Lennon, was convicted in October of harassing two journalists and causing fear of violence.</description>
     </item>
   
     <item>
       <title>Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’</title>
       <link>https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html</link>
       <pubDate>Wed, 16 Dec 2026 12:14:46 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>Brazil’s Supreme Court vastly expanded its powers to fight online attacks by the far right and protect the nation’s democracy. Facing a crisis, it has reversed course.</description>
     </item>
   
     <item>
       <title>Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial</title>
       <link>https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html</link>
       <pubDate>Wed, 16 Dec 2026 12:13:27 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>Sara Duterte, a front-runner to be the country’s next president, is facing a lifelong ban from office as a feud between two political dynasties intensifies.</description>
     </item>
   
     <item>
-      <title>Italy Joins the List of Countries Trying to Keep Children Off Social Media</title>
-      <link>https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html</link>
-      <pubDate>Wed, 16 Dec 2026 11:21:08 +0000</pubDate>
-      <description>Italy has barred anyone under 13 from using social media as other nations make similar efforts. Whether the bans will work is not yet clear.</description>
-    </item>
-  
-    <item>
-      <title>Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later</title>
-      <link>https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html</link>
-      <pubDate>Wed, 16 Dec 2026 04:44:01 +0000</pubDate>
-      <description>A person arrested overseas is expected to be extradited to face charges over the deaths of 29 miners in the disaster, one of the worst in the country’s history.</description>
-    </item>
-  
-    <item>
-      <title>U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo</title>
-      <link>https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html</link>
-      <pubDate>Tue, 15 Dec 2026 18:50:11 +0000</pubDate>
-      <description>The memo from Christian Turner, the ambassador to the U.S., described President Trump’s “friendship” with President Vladimir V. Putin as a “blocker” to peace.</description>
-    </item>
-  
-    <item>
-      <title>Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea</title>
-      <link>https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html</link>
-      <pubDate>Tue, 15 Dec 2026 18:26:50 +0000</pubDate>
-      <description>A 26-year-old Pentecostal carpenter is an example of how people deported by the Trump administration to third countries face forcible returns despite U.S. court orders.</description>
-    </item>
-  
-    <item>
-      <title>One Couple’s Fight for Same-Sex Marriage Recognition in Japan</title>
-      <link>https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html</link>
-      <pubDate>Wed, 16 Dec 2026 05:01:07 +0000</pubDate>
-      <description>A court in Japan, where same-sex marriages are not legal, ordered a city to register one from France. The case is part of a wider debate over marriage equality.</description>
+      <title>They’re No Longer Bowing Before Trump at Home or Abroad</title>
+      <link>https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html</link>
+      <pubDate>Wed, 16 Dec 2026 22:41:31 +0000</pubDate>
+      <description>There was a subtle but notable shift in the interactions among President Trump and his guests at the G20 summit, many of whom made it clear they believed the United States was on the wrong course.</description>
     </item>
   
   </channel>
