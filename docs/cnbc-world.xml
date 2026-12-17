@@ -4,22 +4,8 @@
     <title>CNBC World</title>
     <link>https://www.cnbc.com/id/100727362/device/rss/rss.html</link>
     <description>RSS feed for CNBC World</description>
-    <lastBuildDate>Wed, 16 Dec 2026 23:10:25 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:24:22 GMT</lastBuildDate>
     
-    <item>
-      <title>Google launches its most powerful cyber AI model as rival labs weigh hacking risks</title>
-      <link>https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html</link>
-      <pubDate>Wed, 16 Dec 2026 16:39:42 GMT</pubDate>
-      <description>Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acquired.</description>
-    </item>
-  
-    <item>
-      <title>Trump made a fortune in crypto. Now billions in family wealth are evaporating</title>
-      <link>https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html</link>
-      <pubDate>Wed, 16 Dec 2026 20:33:59 GMT</pubDate>
-      <description>As President Donald Trump champions crypto, his family&apos;s World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.</description>
-    </item>
-  
     <item>
       <title>Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry</title>
       <link>https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html</link>
@@ -28,31 +14,59 @@
     </item>
   
     <item>
-      <title>Uber snaps record losing streak as robotaxi pressure drags on the stock</title>
-      <link>https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html</link>
-      <pubDate>Wed, 16 Dec 2026 22:45:46 GMT</pubDate>
-      <description>A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.</description>
+      <title>Senate passes bill banning Chinese automakers in U.S. through at least 2042</title>
+      <link>https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html</link>
+      <pubDate>Thu, 17 Dec 2026 00:52:38 GMT</pubDate>
+      <description>The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.</description>
     </item>
   
     <item>
-      <title>Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000</title>
-      <link>https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html</link>
-      <pubDate>Wed, 16 Dec 2026 21:18:51 GMT</pubDate>
-      <description>After a federal agency&apos;s early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.</description>
+      <title>U.S. and South Korean officials reject claims Washington wanted a piece of Samsung</title>
+      <link>https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html</link>
+      <pubDate>Thu, 17 Dec 2026 01:34:16 GMT</pubDate>
+      <description>U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.</description>
     </item>
   
     <item>
-      <title>Principal CEO: Signs ‘AI was involved’ in cyberattack</title>
-      <link>https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html</link>
-      <pubDate>Wed, 16 Dec 2026 20:33:01 GMT</pubDate>
-      <description>Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider&apos;s roughly 12-day outage.</description>
+      <title>Singapore export growth plunges sharply in November, missing expectations by a wide margin</title>
+      <link>https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html</link>
+      <pubDate>Thu, 17 Dec 2026 03:15:57 GMT</pubDate>
+      <description>The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.</description>
     </item>
   
     <item>
-      <title>Jeffries releases AI &apos;bill of rights,&apos; laying out Democrats&apos; plan to regulate the technology</title>
-      <link>https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html</link>
-      <pubDate>Wed, 16 Dec 2026 19:46:38 GMT</pubDate>
-      <description>Democrats have vowed when they take majorities in the House and Senate in January to prioritize regulating AI.</description>
+      <title>Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan</title>
+      <link>https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html</link>
+      <pubDate>Wed, 16 Dec 2026 23:18:14 GMT</pubDate>
+      <description>TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.</description>
+    </item>
+  
+    <item>
+      <title>Beyond the hype: The race to bring robots into everyday life in Asia </title>
+      <link>https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html</link>
+      <pubDate>Thu, 17 Dec 2026 02:09:37 GMT</pubDate>
+      <description>Singapore’s Punggol trial tests robots for everyday work as Japan and South Korea target wider rollout and China’s robotics industry faces a shakeout.</description>
+    </item>
+  
+    <item>
+      <title>Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready</title>
+      <link>https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html</link>
+      <pubDate>Thu, 17 Dec 2026 01:14:18 GMT</pubDate>
+      <description>India is one of the world&apos;s most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.</description>
+    </item>
+  
+    <item>
+      <title>Microsoft and Amazon join Trump&apos;s voluntary AI safety pact</title>
+      <link>https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html</link>
+      <pubDate>Thu, 17 Dec 2026 01:22:57 GMT</pubDate>
+      <description>Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.</description>
+    </item>
+  
+    <item>
+      <title>Europe’s major central banks poised to follow the Fed with year-end rate hikes</title>
+      <link>https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html</link>
+      <pubDate>Thu, 17 Dec 2026 00:01:01 GMT</pubDate>
+      <description>Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.</description>
     </item>
   
     <item>
@@ -70,45 +84,31 @@
     </item>
   
     <item>
-      <title>$200 million worth of Nvidia chips found in stolen tractor-trailers in California</title>
-      <link>https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html</link>
-      <pubDate>Wed, 16 Dec 2026 17:52:01 GMT</pubDate>
-      <description>Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.</description>
+      <title>Trump made a fortune in crypto. Now billions in family wealth are evaporating</title>
+      <link>https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html</link>
+      <pubDate>Wed, 16 Dec 2026 20:33:59 GMT</pubDate>
+      <description>As President Donald Trump champions crypto, his family&apos;s World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.</description>
     </item>
   
     <item>
-      <title>Can the government, and billions of dollars, make flying safer and more efficient?</title>
-      <link>https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html</link>
-      <pubDate>Wed, 16 Dec 2026 18:35:10 GMT</pubDate>
-      <description>The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.</description>
+      <title>‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not</title>
+      <link>https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html</link>
+      <pubDate>Wed, 16 Dec 2026 07:26:47 GMT</pubDate>
+      <description>Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.</description>
     </item>
   
     <item>
-      <title>The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead</title>
-      <link>https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html</link>
-      <pubDate>Wed, 16 Dec 2026 10:12:03 GMT</pubDate>
-      <description>Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.</description>
+      <title>Trump tells Xi U.S. is willing to export more chips to China, Xinhua says</title>
+      <link>https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html</link>
+      <pubDate>Wed, 16 Dec 2026 23:48:08 GMT</pubDate>
+      <description>Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.</description>
     </item>
   
     <item>
-      <title>The &apos;Santa Claus&apos; rally looks in doubt. Here&apos;s how to hedge</title>
-      <link>https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html</link>
-      <pubDate>Wed, 16 Dec 2026 18:19:10 GMT</pubDate>
-      <description>Mike Khouw shows how a January put spread on QQQ could cushion a further tech sell-off, with protection capped below the lower strike.</description>
-    </item>
-  
-    <item>
-      <title>Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken</title>
-      <link>https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html</link>
-      <pubDate>Wed, 16 Dec 2026 20:13:36 GMT</pubDate>
-      <description>U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.</description>
-    </item>
-  
-    <item>
-      <title>Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns</title>
-      <link>https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html</link>
-      <pubDate>Wed, 16 Dec 2026 19:15:44 GMT</pubDate>
-      <description>The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.</description>
+      <title>Google launches its most powerful cyber AI model as rival labs weigh hacking risks</title>
+      <link>https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html</link>
+      <pubDate>Wed, 16 Dec 2026 16:39:42 GMT</pubDate>
+      <description>Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acquired.</description>
     </item>
   
   </channel>
