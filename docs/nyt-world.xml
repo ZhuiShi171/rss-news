@@ -4,7 +4,7 @@
     <title>NYT World</title>
     <link>https://rss.nytimes.com/services/xml/rss/nyt/World.xml</link>
     <description>RSS feed for NYT World</description>
-    <lastBuildDate>Fri, 18 Dec 2026 11:57:17 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:29:16 GMT</lastBuildDate>
     
     <item>
       <title>Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots</title>
@@ -18,16 +18,25 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.</title>
       <link>https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html</link>
-      <pubDate>Fri, 18 Dec 2026 11:51:48 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 16:55:02 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>Germany Is Set to Give Vast New Powers to Intelligence Agencies</title>
+      <title>Germany Gives Vast New Powers to Intelligence Agencies</title>
       <link>https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html</link>
-      <pubDate>Fri, 18 Dec 2026 09:02:25 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 13:58:02 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>The UK’s House of Lords Survived Centuries. Is This How It Ends?</title>
+      <link>https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html</link>
+      <pubDate>Fri, 18 Dec 2026 16:34:16 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -43,7 +52,16 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>Poland, U.K. Hacks by Secretive Russian Agency Signal Shift</title>
+      <title>Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear</title>
+      <link>https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html</link>
+      <pubDate>Fri, 18 Dec 2026 16:21:48 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift</title>
       <link>https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html</link>
       <pubDate>Fri, 18 Dec 2026 09:59:30 +0000</pubDate>
       <description>nytimes.com
@@ -82,18 +100,14 @@ Please enable JS and disable any ad blocker</description>
       <title>Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset</title>
       <link>https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html</link>
       <pubDate>Fri, 18 Dec 2026 05:01:12 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.</description>
     </item>
   
     <item>
       <title>UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate</title>
       <link>https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html</link>
       <pubDate>Thu, 17 Dec 2026 22:44:53 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.</description>
     </item>
   
     <item>
@@ -111,24 +125,10 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force</title>
-      <link>https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html</link>
-      <pubDate>Thu, 17 Dec 2026 15:03:20 +0000</pubDate>
-      <description>Board of Peace officials are optimistic about working with Prime Minister Gadi Eisenkot of Israel on their plans for the Palestinian enclave after he ousted Benjamin Netanyahu from office.</description>
-    </item>
-  
-    <item>
-      <title>Morocco Names Its First Ambassador to Israel, Prompting Praise and Outrage</title>
-      <link>https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html</link>
-      <pubDate>Thu, 17 Dec 2026 21:05:10 +0000</pubDate>
-      <description>Zineb Bentahila, a longtime diplomat who helped advance relations between the two nations, will lead Morocco’s first embassy in Israel.</description>
-    </item>
-  
-    <item>
-      <title>Hezbollah Demonstrations Shut Down Beirut Streets</title>
-      <link>https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html</link>
-      <pubDate>Fri, 18 Dec 2026 10:02:05 +0000</pubDate>
-      <description>Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest.</description>
+      <title>2026 in Pictures</title>
+      <link>https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html</link>
+      <pubDate>Fri, 18 Dec 2026 17:11:59 +0000</pubDate>
+      <description>New York Times photographers showcase some of their most powerful images of 2026.</description>
     </item>
   
   </channel>

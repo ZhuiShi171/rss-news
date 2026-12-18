@@ -4,13 +4,27 @@
     <title>CNBC World</title>
     <link>https://www.cnbc.com/id/100727362/device/rss/rss.html</link>
     <description>RSS feed for CNBC World</description>
-    <lastBuildDate>Fri, 18 Dec 2026 11:57:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:29:21 GMT</lastBuildDate>
     
     <item>
-      <title>Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz</title>
-      <link>https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html</link>
-      <pubDate>Fri, 18 Dec 2026 11:36:18 GMT</pubDate>
-      <description>Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.</description>
+      <title>Micron offers year-end reassurance on AI buildout. But skepticism remains</title>
+      <link>https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html</link>
+      <pubDate>Fri, 18 Dec 2026 17:02:45 GMT</pubDate>
+      <description>Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there&apos;s no slowdown in sight.</description>
+    </item>
+  
+    <item>
+      <title>Nvidia is making AI cloud providers police their customers’ customers, documents show</title>
+      <link>https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html</link>
+      <pubDate>Fri, 18 Dec 2026 13:49:13 GMT</pubDate>
+      <description>Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.</description>
+    </item>
+  
+    <item>
+      <title>Airlines bet on the rich like never before to fuel profits for years to come</title>
+      <link>https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html</link>
+      <pubDate>Fri, 18 Dec 2026 15:21:21 GMT</pubDate>
+      <description>Airlines including United and Delta say premium travel is the key to steady profits in the future.</description>
     </item>
   
     <item>
@@ -28,6 +42,27 @@
     </item>
   
     <item>
+      <title>Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz</title>
+      <link>https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html</link>
+      <pubDate>Fri, 18 Dec 2026 16:57:46 GMT</pubDate>
+      <description>Oil prices were mixed on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about supply disruptions.</description>
+    </item>
+  
+    <item>
+      <title>How managers can coach their teams as AI changes the job</title>
+      <link>https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html</link>
+      <pubDate>Fri, 18 Dec 2026 12:36:59 GMT</pubDate>
+      <description>Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.</description>
+    </item>
+  
+    <item>
+      <title>What’s next for Nvidia after Lutnick’s grilling in Congress </title>
+      <link>https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html</link>
+      <pubDate>Fri, 18 Dec 2026 13:24:32 GMT</pubDate>
+      <description>Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.</description>
+    </item>
+  
+    <item>
       <title>Why South Korea’s central bank is staring at a potential strike for the first time in 76 years</title>
       <link>https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html</link>
       <pubDate>Fri, 18 Dec 2026 06:19:28 GMT</pubDate>
@@ -35,10 +70,17 @@
     </item>
   
     <item>
-      <title>How managers can coach their teams as AI changes the job</title>
-      <link>https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html</link>
-      <pubDate>Fri, 18 Dec 2026 05:01:01 GMT</pubDate>
-      <description>Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.</description>
+      <title>Wall Street is growing wary of AI debt. Here’s what it will still finance</title>
+      <link>https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html</link>
+      <pubDate>Thu, 17 Dec 2026 13:06:02 GMT</pubDate>
+      <description>With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.</description>
+    </item>
+  
+    <item>
+      <title>Modi’s mega trade deals could turn India into a $2 trillion export powerhouse</title>
+      <link>https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html</link>
+      <pubDate>Thu, 17 Dec 2026 08:56:23 GMT</pubDate>
+      <description>New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.</description>
     </item>
   
     <item>
@@ -67,48 +109,6 @@
       <link>https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html</link>
       <pubDate>Thu, 17 Dec 2026 19:19:18 GMT</pubDate>
       <description>Traders&apos; response to Commerce Secretary Howard Lutnick&apos;s testimony to congress could not be more different than during Nvidia CEO Jensen Huang&apos;s two weeks ago, judging by options flows around Nvidia</description>
-    </item>
-  
-    <item>
-      <title>Wall Street is growing wary of AI debt. Here’s what it will still finance</title>
-      <link>https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html</link>
-      <pubDate>Thu, 17 Dec 2026 13:06:02 GMT</pubDate>
-      <description>With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.</description>
-    </item>
-  
-    <item>
-      <title>Modi’s mega trade deals could turn India into a $2 trillion export powerhouse</title>
-      <link>https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html</link>
-      <pubDate>Thu, 17 Dec 2026 08:56:23 GMT</pubDate>
-      <description>New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.</description>
-    </item>
-  
-    <item>
-      <title>Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge</title>
-      <link>https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html</link>
-      <pubDate>Thu, 17 Dec 2026 19:15:04 GMT</pubDate>
-      <description>Trump vetoed a bill that would let Epstein survivors sue over withheld records.</description>
-    </item>
-  
-    <item>
-      <title>FDA approves Novo&apos;s next-generation obesity injection, Glemway</title>
-      <link>https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html</link>
-      <pubDate>Thu, 17 Dec 2026 23:15:12 GMT</pubDate>
-      <description>It&apos;s the first approval of a product that combines GLP-1 – the active ingredient in Novo&apos;s Wegovy – with another compound that targets the amylin pathway.</description>
-    </item>
-  
-    <item>
-      <title>Beyond the hype: The race to bring robots into everyday life in Asia </title>
-      <link>https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html</link>
-      <pubDate>Thu, 17 Dec 2026 03:40:41 GMT</pubDate>
-      <description>Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.</description>
-    </item>
-  
-    <item>
-      <title>ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market</title>
-      <link>https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html</link>
-      <pubDate>Fri, 18 Dec 2026 02:24:58 GMT</pubDate>
-      <description>Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.</description>
     </item>
   
   </channel>
