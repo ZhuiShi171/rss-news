@@ -4,8 +4,15 @@
     <title>CNBC World</title>
     <link>https://www.cnbc.com/id/100727362/device/rss/rss.html</link>
     <description>RSS feed for CNBC World</description>
-    <lastBuildDate>Fri, 18 Dec 2026 00:12:21 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:44:25 GMT</lastBuildDate>
     
+    <item>
+      <title>Japan raises rates to fresh 31-year high as core inflation surges to highest in a year</title>
+      <link>https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html</link>
+      <pubDate>Fri, 18 Dec 2026 03:58:03 GMT</pubDate>
+      <description>Headline inflation climbed to 2.5% from 2.3%, while the so called &quot;core-core&quot; inflation metric — which excludes fresh food and energy — held steady at 2.2%.</description>
+    </item>
+  
     <item>
       <title>&apos;That&apos;s not nice&apos;: Six takeaways from Howard Lutnick going on defense before Senate panel</title>
       <link>https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html</link>
@@ -14,31 +21,17 @@
     </item>
   
     <item>
-      <title>Micron beats on earnings as revenue more than quadruples. Stock still drops</title>
-      <link>https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html</link>
-      <pubDate>Thu, 17 Dec 2026 23:21:06 GMT</pubDate>
-      <description>Micron is in the midst of a growth surge due to AI demand and price hikes for memory.</description>
+      <title>Congress passes bill banning Chinese vehicles in U.S., sends to Trump</title>
+      <link>https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html</link>
+      <pubDate>Thu, 17 Dec 2026 19:58:18 GMT</pubDate>
+      <description>The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country&apos;s automotive industry.</description>
     </item>
   
     <item>
-      <title>Japan core inflation surges to highest in a year as markets brace for BOJ decision</title>
-      <link>https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html</link>
-      <pubDate>Fri, 18 Dec 2026 00:00:10 GMT</pubDate>
-      <description>Headline inflation climbed to 2.5% from 2.3%, while the so called &quot;core-core&quot; inflation metric — which excludes fresh food and energy — held steady at 2.2%.</description>
-    </item>
-  
-    <item>
-      <title>FIFA confirms 2030 and 2034 men&apos;s World Cups will air on Netflix in the U.S.</title>
-      <link>https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html</link>
-      <pubDate>Thu, 17 Dec 2026 22:55:07 GMT</pubDate>
-      <description>Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men&apos;s World Cups.</description>
-    </item>
-  
-    <item>
-      <title>FDA approves Novo&apos;s next-generation obesity injection, Glemway</title>
-      <link>https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html</link>
-      <pubDate>Thu, 17 Dec 2026 23:15:12 GMT</pubDate>
-      <description>It&apos;s the first approval of a product that combines GLP-1 – the active ingredient in Novo&apos;s Wegovy – with another compound that targets the amylin pathway.</description>
+      <title>Nvidia options did something interesting during Lutnick&apos;s testimony  </title>
+      <link>https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html</link>
+      <pubDate>Thu, 17 Dec 2026 19:19:18 GMT</pubDate>
+      <description>Traders&apos; response to Commerce Secretary Howard Lutnick&apos;s testimony to congress could not be more different than during Nvidia CEO Jensen Huang&apos;s two weeks ago, judging by options flows around Nvidia</description>
     </item>
   
     <item>
@@ -49,10 +42,31 @@
     </item>
   
     <item>
-      <title>Nvidia options did something interesting during Lutnick&apos;s testimony  </title>
-      <link>https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html</link>
-      <pubDate>Thu, 17 Dec 2026 19:19:18 GMT</pubDate>
-      <description>Traders&apos; response to Commerce Secretary Howard Lutnick&apos;s testimony to congress could not be more different than during Nvidia CEO Jensen Huang&apos;s two weeks ago, judging by options flows around Nvidia</description>
+      <title>How managers can coach their teams as AI changes the job</title>
+      <link>https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html</link>
+      <pubDate>Fri, 18 Dec 2026 05:01:01 GMT</pubDate>
+      <description>Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.</description>
+    </item>
+  
+    <item>
+      <title>FDA approves Novo&apos;s next-generation obesity injection, Glemway</title>
+      <link>https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html</link>
+      <pubDate>Thu, 17 Dec 2026 23:15:12 GMT</pubDate>
+      <description>It&apos;s the first approval of a product that combines GLP-1 – the active ingredient in Novo&apos;s Wegovy – with another compound that targets the amylin pathway.</description>
+    </item>
+  
+    <item>
+      <title>Micron&apos;s beat-and-raise wasn&apos;t enough. What&apos;s hitting the stock and how we feel about it</title>
+      <link>https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html</link>
+      <pubDate>Fri, 18 Dec 2026 01:48:52 GMT</pubDate>
+      <description>Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.</description>
+    </item>
+  
+    <item>
+      <title>FIFA confirms 2030 and 2034 men&apos;s World Cups will air on Netflix in the U.S.</title>
+      <link>https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html</link>
+      <pubDate>Thu, 17 Dec 2026 22:55:07 GMT</pubDate>
+      <description>Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men&apos;s World Cups.</description>
     </item>
   
     <item>
@@ -67,13 +81,6 @@
       <link>https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html</link>
       <pubDate>Thu, 17 Dec 2026 03:40:41 GMT</pubDate>
       <description>Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.</description>
-    </item>
-  
-    <item>
-      <title>Oil prices surge 4% as Iran escalates attacks on Middle East tankers </title>
-      <link>https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html</link>
-      <pubDate>Thu, 17 Dec 2026 19:47:04 GMT</pubDate>
-      <description>At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.</description>
     </item>
   
     <item>
@@ -98,17 +105,10 @@
     </item>
   
     <item>
-      <title>European Central Bank follows Fed with rate hike after surprise UK hold</title>
-      <link>https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html</link>
-      <pubDate>Thu, 17 Dec 2026 15:09:51 GMT</pubDate>
-      <description>In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.</description>
-    </item>
-  
-    <item>
-      <title>Small businesses are betting against their own losses. Here’s how it could pay off</title>
-      <link>https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html</link>
-      <pubDate>Thu, 17 Dec 2026 05:07:40 GMT</pubDate>
-      <description>Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.</description>
+      <title>Anthropic&apos;s Daniela Amodei becomes the richest self-made woman in America</title>
+      <link>https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html</link>
+      <pubDate>Thu, 17 Dec 2026 20:56:22 GMT</pubDate>
+      <description>Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.</description>
     </item>
   
   </channel>
