@@ -4,27 +4,34 @@
     <title>CNBC World</title>
     <link>https://www.cnbc.com/id/100727362/device/rss/rss.html</link>
     <description>RSS feed for CNBC World</description>
-    <lastBuildDate>Fri, 18 Dec 2026 21:16:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:48:05 GMT</lastBuildDate>
     
+    <item>
+      <title>Anthropic soars 12% to close above $2 trillion market cap for the first time</title>
+      <link>https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html</link>
+      <pubDate>Fri, 18 Dec 2026 22:13:40 GMT</pubDate>
+      <description>Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.</description>
+    </item>
+  
     <item>
       <title>Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing</title>
       <link>https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html</link>
-      <pubDate>Fri, 18 Dec 2026 18:38:32 GMT</pubDate>
-      <description>The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.</description>
+      <pubDate>Fri, 18 Dec 2026 21:38:05 GMT</pubDate>
+      <description>The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.</description>
     </item>
   
     <item>
       <title>Micron offers year-end reassurance on AI buildout. But skepticism remains</title>
       <link>https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html</link>
-      <pubDate>Fri, 18 Dec 2026 20:27:28 GMT</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:27:34 GMT</pubDate>
       <description>Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there&apos;s no slowdown in sight.</description>
     </item>
   
     <item>
-      <title>Nvidia is making AI cloud providers police their customers’ customers, documents show</title>
-      <link>https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html</link>
-      <pubDate>Fri, 18 Dec 2026 13:49:13 GMT</pubDate>
-      <description>Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.</description>
+      <title>U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid</title>
+      <link>https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html</link>
+      <pubDate>Fri, 18 Dec 2026 23:35:23 GMT</pubDate>
+      <description>Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.</description>
     </item>
   
     <item>
@@ -35,10 +42,10 @@
     </item>
   
     <item>
-      <title>Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning</title>
-      <link>https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html</link>
-      <pubDate>Fri, 18 Dec 2026 19:58:58 GMT</pubDate>
-      <description>The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.</description>
+      <title>Nvidia is making AI cloud providers police their customers’ customers, documents show</title>
+      <link>https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html</link>
+      <pubDate>Fri, 18 Dec 2026 13:49:13 GMT</pubDate>
+      <description>Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.</description>
     </item>
   
     <item>
@@ -49,17 +56,10 @@
     </item>
   
     <item>
-      <title>Amazon signs deal with rival Zipline to boost drone deliveries</title>
-      <link>https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html</link>
-      <pubDate>Fri, 18 Dec 2026 19:25:48 GMT</pubDate>
-      <description>Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.</description>
-    </item>
-  
-    <item>
-      <title>Airlines bet on the rich like never before to fuel profits for years to come</title>
-      <link>https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html</link>
-      <pubDate>Fri, 18 Dec 2026 15:21:21 GMT</pubDate>
-      <description>Airlines including United and Delta say premium travel is the key to steady profits in the future.</description>
+      <title>Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning</title>
+      <link>https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html</link>
+      <pubDate>Fri, 18 Dec 2026 19:58:58 GMT</pubDate>
+      <description>The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.</description>
     </item>
   
     <item>
@@ -77,6 +77,20 @@
     </item>
   
     <item>
+      <title>Amazon signs deal with rival Zipline to boost drone deliveries</title>
+      <link>https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html</link>
+      <pubDate>Fri, 18 Dec 2026 19:25:48 GMT</pubDate>
+      <description>Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.</description>
+    </item>
+  
+    <item>
+      <title>Airlines bet on the rich like never before to fuel profits for years to come</title>
+      <link>https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html</link>
+      <pubDate>Fri, 18 Dec 2026 15:21:21 GMT</pubDate>
+      <description>Airlines including United and Delta say premium travel is the key to steady profits in the future.</description>
+    </item>
+  
+    <item>
       <title>Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction</title>
       <link>https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html</link>
       <pubDate>Fri, 18 Dec 2026 10:34:01 GMT</pubDate>
@@ -86,7 +100,7 @@
     <item>
       <title>Lawsuit seeks to undo Trump name change of Lake Ontario to &apos;Lake America&apos; </title>
       <link>https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html</link>
-      <pubDate>Fri, 18 Dec 2026 19:01:45 GMT</pubDate>
+      <pubDate>Fri, 18 Dec 2026 21:47:27 GMT</pubDate>
       <description>The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.</description>
     </item>
   
@@ -95,20 +109,6 @@
       <link>https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html</link>
       <pubDate>Fri, 18 Dec 2026 17:50:23 GMT</pubDate>
       <description>Disney&apos;s and Marvel&apos;s &quot;Avengers: Doomsday&quot; has been panned by critics, but that won&apos;t impact a record-breaking opening weekend, box office analysts say.</description>
-    </item>
-  
-    <item>
-      <title>Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz</title>
-      <link>https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html</link>
-      <pubDate>Fri, 18 Dec 2026 20:06:55 GMT</pubDate>
-      <description>Iran&apos;s Revolutionary Guards Navy on Wednesday declared a &quot;new phase&quot; of management of the strategically vital Strait of Hormuz.</description>
-    </item>
-  
-    <item>
-      <title>What’s next for Nvidia after Lutnick’s grilling in Congress </title>
-      <link>https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html</link>
-      <pubDate>Fri, 18 Dec 2026 13:24:32 GMT</pubDate>
-      <description>Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.</description>
     </item>
   
   </channel>
