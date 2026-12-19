@@ -4,15 +4,8 @@
     <title>CNBC World</title>
     <link>https://www.cnbc.com/id/100727362/device/rss/rss.html</link>
     <description>RSS feed for CNBC World</description>
-    <lastBuildDate>Sat, 19 Dec 2026 16:00:29 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:43:09 GMT</lastBuildDate>
     
-    <item>
-      <title>Anthropic soars 12% to close above $2 trillion market cap for the first time</title>
-      <link>https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html</link>
-      <pubDate>Fri, 18 Dec 2026 22:13:40 GMT</pubDate>
-      <description>Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.</description>
-    </item>
-  
     <item>
       <title>Countries are racing to build small nuclear reactors. They disagree on who should pay</title>
       <link>https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html</link>
@@ -28,10 +21,10 @@
     </item>
   
     <item>
-      <title>Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds</title>
-      <link>https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html</link>
-      <pubDate>Sat, 19 Dec 2026 13:00:01 GMT</pubDate>
-      <description>A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.</description>
+      <title>Anthropic soars 12% to close above $2 trillion market cap for the first time</title>
+      <link>https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html</link>
+      <pubDate>Fri, 18 Dec 2026 22:13:40 GMT</pubDate>
+      <description>Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.</description>
     </item>
   
     <item>
@@ -56,17 +49,17 @@
     </item>
   
     <item>
+      <title>Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds</title>
+      <link>https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html</link>
+      <pubDate>Sat, 19 Dec 2026 13:00:01 GMT</pubDate>
+      <description>A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.</description>
+    </item>
+  
+    <item>
       <title>Micron offers year-end reassurance on AI buildout. But skepticism remains</title>
       <link>https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html</link>
       <pubDate>Fri, 18 Dec 2026 21:27:34 GMT</pubDate>
       <description>Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there&apos;s no slowdown in sight.</description>
-    </item>
-  
-    <item>
-      <title>U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid</title>
-      <link>https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html</link>
-      <pubDate>Sat, 19 Dec 2026 04:28:46 GMT</pubDate>
-      <description>Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.</description>
     </item>
   
     <item>
@@ -77,10 +70,10 @@
     </item>
   
     <item>
-      <title>Wall Street is growing wary of AI debt. Here’s what it will still finance</title>
-      <link>https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html</link>
-      <pubDate>Thu, 17 Dec 2026 13:06:02 GMT</pubDate>
-      <description>With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.</description>
+      <title>U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid</title>
+      <link>https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html</link>
+      <pubDate>Sat, 19 Dec 2026 04:28:46 GMT</pubDate>
+      <description>Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.</description>
     </item>
   
     <item>
@@ -109,6 +102,13 @@
       <link>https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html</link>
       <pubDate>Fri, 18 Dec 2026 13:49:13 GMT</pubDate>
       <description>Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.</description>
+    </item>
+  
+    <item>
+      <title>Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning</title>
+      <link>https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html</link>
+      <pubDate>Fri, 18 Dec 2026 19:58:58 GMT</pubDate>
+      <description>The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.</description>
     </item>
   
   </channel>
