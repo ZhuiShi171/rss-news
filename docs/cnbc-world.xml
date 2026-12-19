@@ -4,7 +4,7 @@
     <title>CNBC World</title>
     <link>https://www.cnbc.com/id/100727362/device/rss/rss.html</link>
     <description>RSS feed for CNBC World</description>
-    <lastBuildDate>Sat, 19 Dec 2026 05:54:47 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:28:03 GMT</lastBuildDate>
     
     <item>
       <title>Anthropic soars 12% to close above $2 trillion market cap for the first time</title>
@@ -14,10 +14,31 @@
     </item>
   
     <item>
+      <title>Countries are racing to build small nuclear reactors. They disagree on who should pay</title>
+      <link>https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html</link>
+      <pubDate>Sat, 19 Dec 2026 06:00:01 GMT</pubDate>
+      <description>Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.</description>
+    </item>
+  
+    <item>
+      <title>How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI</title>
+      <link>https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html</link>
+      <pubDate>Sat, 19 Dec 2026 09:46:52 GMT</pubDate>
+      <description>Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.</description>
+    </item>
+  
+    <item>
       <title>Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing</title>
       <link>https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html</link>
       <pubDate>Fri, 18 Dec 2026 21:38:05 GMT</pubDate>
       <description>The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.</description>
+    </item>
+  
+    <item>
+      <title>CD sales are surging — here&apos;s why Gen Z are driving a physical music revival</title>
+      <link>https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html</link>
+      <pubDate>Fri, 18 Dec 2026 11:51:24 GMT</pubDate>
+      <description>&quot;Gen Z have a greater mistrust of the streaming services,&quot; Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.</description>
     </item>
   
     <item>
@@ -35,31 +56,10 @@
     </item>
   
     <item>
-      <title>CD sales are surging — here&apos;s why Gen Z are driving a physical music revival</title>
-      <link>https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html</link>
-      <pubDate>Fri, 18 Dec 2026 11:51:24 GMT</pubDate>
-      <description>&quot;Gen Z have a greater mistrust of the streaming services,&quot; Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.</description>
-    </item>
-  
-    <item>
-      <title>Nvidia is making AI cloud providers police their customers’ customers, documents show</title>
-      <link>https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html</link>
-      <pubDate>Fri, 18 Dec 2026 13:49:13 GMT</pubDate>
-      <description>Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.</description>
-    </item>
-  
-    <item>
       <title>How managers can coach their teams as AI changes the job</title>
       <link>https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html</link>
       <pubDate>Fri, 18 Dec 2026 12:36:59 GMT</pubDate>
       <description>Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.</description>
-    </item>
-  
-    <item>
-      <title>Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning</title>
-      <link>https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html</link>
-      <pubDate>Fri, 18 Dec 2026 19:58:58 GMT</pubDate>
-      <description>The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.</description>
     </item>
   
     <item>
@@ -74,6 +74,20 @@
       <link>https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html</link>
       <pubDate>Thu, 17 Dec 2026 08:56:23 GMT</pubDate>
       <description>New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.</description>
+    </item>
+  
+    <item>
+      <title>Nvidia is making AI cloud providers police their customers’ customers, documents show</title>
+      <link>https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html</link>
+      <pubDate>Fri, 18 Dec 2026 13:49:13 GMT</pubDate>
+      <description>Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.</description>
+    </item>
+  
+    <item>
+      <title>Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning</title>
+      <link>https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html</link>
+      <pubDate>Fri, 18 Dec 2026 19:58:58 GMT</pubDate>
+      <description>The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.</description>
     </item>
   
     <item>
@@ -95,20 +109,6 @@
       <link>https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html</link>
       <pubDate>Fri, 18 Dec 2026 10:34:01 GMT</pubDate>
       <description>Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.</description>
-    </item>
-  
-    <item>
-      <title>Lawsuit seeks to undo Trump name change of Lake Ontario to &apos;Lake America&apos; </title>
-      <link>https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html</link>
-      <pubDate>Fri, 18 Dec 2026 21:47:27 GMT</pubDate>
-      <description>The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.</description>
-    </item>
-  
-    <item>
-      <title>Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend</title>
-      <link>https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html</link>
-      <pubDate>Fri, 18 Dec 2026 17:50:23 GMT</pubDate>
-      <description>Disney&apos;s and Marvel&apos;s &quot;Avengers: Doomsday&quot; has been panned by critics, but that won&apos;t impact a record-breaking opening weekend, box office analysts say.</description>
     </item>
   
   </channel>
