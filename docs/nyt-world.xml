@@ -4,7 +4,7 @@
     <title>NYT World</title>
     <link>https://rss.nytimes.com/services/xml/rss/nyt/World.xml</link>
     <description>RSS feed for NYT World</description>
-    <lastBuildDate>Sun, 20 Dec 2026 14:02:51 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:42:27 GMT</lastBuildDate>
     
     <item>
       <title>How Pride and Politics Contributed to Nepal’s Flood Catastrophe</title>
@@ -16,9 +16,9 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again</title>
-      <link>https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html</link>
-      <pubDate>Sun, 20 Dec 2026 13:17:00 +0000</pubDate>
+      <title>Ukraine Launches Fresh Strikes on Key Crimean Bridge</title>
+      <link>https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html</link>
+      <pubDate>Sun, 20 Dec 2026 16:54:43 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -27,16 +27,25 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>Hezbollah Supporters Protest Lebanese Government in Beirut</title>
       <link>https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html</link>
-      <pubDate>Sun, 20 Dec 2026 11:34:16 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 17:45:26 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers</title>
+      <title>Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again</title>
+      <link>https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html</link>
+      <pubDate>Sun, 20 Dec 2026 16:34:34 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers</title>
       <link>https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html</link>
-      <pubDate>Sun, 20 Dec 2026 06:00:07 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 14:15:27 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -45,7 +54,7 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?</title>
       <link>https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html</link>
-      <pubDate>Sun, 20 Dec 2026 05:01:06 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 05:01:07 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -91,9 +100,7 @@ Please enable JS and disable any ad blocker</description>
       <title>France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget</title>
       <link>https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html</link>
       <pubDate>Sat, 19 Dec 2026 19:21:34 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.</description>
     </item>
   
     <item>
@@ -111,9 +118,9 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>Senate Approves Surveillance Extension, but Defense Bill Stalls</title>
+      <title>Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak</title>
       <link>https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html</link>
-      <pubDate>Sun, 20 Dec 2026 10:05:08 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 16:23:06 +0000</pubDate>
       <description>The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.</description>
     </item>
   
@@ -122,13 +129,6 @@ Please enable JS and disable any ad blocker</description>
       <link>https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html</link>
       <pubDate>Sun, 20 Dec 2026 01:07:41 +0000</pubDate>
       <description>The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.</description>
-    </item>
-  
-    <item>
-      <title>Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84</title>
-      <link>https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html</link>
-      <pubDate>Sat, 19 Dec 2026 23:59:51 +0000</pubDate>
-      <description>She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenberg’s “Dead Ringers.”</description>
     </item>
   
   </channel>
