@@ -4,7 +4,7 @@
     <title>NYT World</title>
     <link>https://rss.nytimes.com/services/xml/rss/nyt/World.xml</link>
     <description>RSS feed for NYT World</description>
-    <lastBuildDate>Sun, 20 Dec 2026 22:06:16 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:27:11 GMT</lastBuildDate>
     
     <item>
       <title>How Pride and Politics Contributed to Nepal’s Flood Catastrophe</title>
@@ -36,7 +36,7 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again</title>
       <link>https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html</link>
-      <pubDate>Sun, 20 Dec 2026 16:34:34 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 16:34:35 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -118,17 +118,17 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
+      <title>Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes</title>
+      <link>https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html</link>
+      <pubDate>Sun, 20 Dec 2026 23:39:24 +0000</pubDate>
+      <description>There are about 30 million video gamers in Iran and prior versions of the top-selling game have been popular with Iranians, despite restrictions.</description>
+    </item>
+  
+    <item>
       <title>A Deadly Virus Nears a Megacity</title>
       <link>https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html</link>
       <pubDate>Sun, 20 Dec 2026 20:22:25 +0000</pubDate>
       <description>Militia violence, fear and fleeing medics have crippled the Ebola response in eastern Congo. Now, the virus has reached a busy trade route to 17 million people in the capital.</description>
-    </item>
-  
-    <item>
-      <title>Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak</title>
-      <link>https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html</link>
-      <pubDate>Sun, 20 Dec 2026 16:23:07 +0000</pubDate>
-      <description>The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.</description>
     </item>
   
   </channel>
