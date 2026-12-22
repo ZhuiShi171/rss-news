@@ -4,12 +4,12 @@
     <title>NYT World</title>
     <link>https://rss.nytimes.com/services/xml/rss/nyt/World.xml</link>
     <description>RSS feed for NYT World</description>
-    <lastBuildDate>Mon, 21 Dec 2026 17:33:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:40 GMT</lastBuildDate>
     
     <item>
       <title>Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine</title>
       <link>https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html</link>
-      <pubDate>Mon, 21 Dec 2026 16:02:04 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 17:47:53 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -43,6 +43,15 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
+      <title>United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms</title>
+      <link>https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html</link>
+      <pubDate>Mon, 21 Dec 2026 22:51:03 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
       <title>What We Know About Iran’s Military Budget</title>
       <link>https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html</link>
       <pubDate>Mon, 21 Dec 2026 10:11:10 +0000</pubDate>
@@ -52,9 +61,18 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>Philip Young Sentenced to Life in Prison for Drugging and Raping Wife Along With Others</title>
+      <title>Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men</title>
       <link>https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html</link>
-      <pubDate>Mon, 21 Dec 2026 14:52:19 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 18:45:22 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Israel Boosts Security Around Minister Amid Right-Wing Protests</title>
+      <link>https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html</link>
+      <pubDate>Mon, 21 Dec 2026 20:26:17 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -82,18 +100,14 @@ Please enable JS and disable any ad blocker</description>
       <title>Ukraine Launches New Strikes on Key Crimean Bridge</title>
       <link>https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html</link>
       <pubDate>Mon, 21 Dec 2026 10:14:39 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.</description>
     </item>
   
     <item>
       <title>U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks</title>
       <link>https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html</link>
-      <pubDate>Mon, 21 Dec 2026 10:52:00 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <pubDate>Mon, 21 Dec 2026 21:03:49 +0000</pubDate>
+      <description>The Gisèle Pelicot case was initially viewed by many as an aberration. But British authorities say drug-facilitated sexual offenses are more widespread than previously thought.</description>
     </item>
   
     <item>
@@ -111,24 +125,10 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers</title>
-      <link>https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html</link>
-      <pubDate>Sun, 20 Dec 2026 14:15:27 +0000</pubDate>
-      <description>Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.</description>
-    </item>
-  
-    <item>
-      <title>A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?</title>
-      <link>https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html</link>
-      <pubDate>Sun, 20 Dec 2026 05:01:07 +0000</pubDate>
-      <description>A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.</description>
-    </item>
-  
-    <item>
-      <title>The Irreplaceable Eyewitness</title>
-      <link>https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html</link>
-      <pubDate>Mon, 21 Dec 2026 10:03:09 +0000</pubDate>
-      <description>As the Times correspondent in pre-revolutionary China, Hallett Abend filed more than 1,000 stories. He was also beaten, bombed and thrust into coups and revolutions. Not a bad life.</description>
+      <title>Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?</title>
+      <link>https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html</link>
+      <pubDate>Mon, 21 Dec 2026 22:25:39 +0000</pubDate>
+      <description>He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.</description>
     </item>
   
   </channel>
