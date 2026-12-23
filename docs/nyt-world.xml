@@ -4,8 +4,17 @@
     <title>NYT World</title>
     <link>https://rss.nytimes.com/services/xml/rss/nyt/World.xml</link>
     <description>RSS feed for NYT World</description>
-    <lastBuildDate>Tue, 22 Dec 2026 20:40:13 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:00:05 GMT</lastBuildDate>
     
+    <item>
+      <title>On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government</title>
+      <link>https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html</link>
+      <pubDate>Tue, 22 Dec 2026 23:21:32 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
     <item>
       <title>In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned</title>
       <link>https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html</link>
@@ -45,7 +54,7 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>What to Know About the Anti-Government Protests in Israel</title>
       <link>https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html</link>
-      <pubDate>Tue, 22 Dec 2026 20:26:22 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 20:41:36 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -63,7 +72,7 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.</title>
       <link>https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html</link>
-      <pubDate>Tue, 22 Dec 2026 19:21:40 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 21:00:49 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -91,9 +100,7 @@ Please enable JS and disable any ad blocker</description>
       <title>Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns</title>
       <link>https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html</link>
       <pubDate>Tue, 22 Dec 2026 10:01:41 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>Doris Salcedo’s “Fragmentos” was made from weapons carried by Latin America’s largest rebel army. The installation commemorates a landmark peace agreement.</description>
     </item>
   
     <item>
@@ -118,17 +125,10 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine</title>
-      <link>https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html</link>
-      <pubDate>Tue, 22 Dec 2026 08:46:11 +0000</pubDate>
-      <description>An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.</description>
-    </item>
-  
-    <item>
-      <title>Small Solar Hits a Big Roadblock</title>
-      <link>https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html</link>
-      <pubDate>Tue, 22 Dec 2026 18:46:37 +0000</pubDate>
-      <description>New York’s governor vetoed a plug-in solar bill, a misleading video from Howard Lutnick, the commerce secretary, and more climate news.</description>
+      <title>U.S. Chips Powered Iranian Drones That Attacked American Forces</title>
+      <link>https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html</link>
+      <pubDate>Tue, 22 Dec 2026 21:00:05 +0000</pubDate>
+      <description>Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.</description>
     </item>
   
   </channel>
