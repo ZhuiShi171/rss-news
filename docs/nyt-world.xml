@@ -4,7 +4,7 @@
     <title>NYT World</title>
     <link>https://rss.nytimes.com/services/xml/rss/nyt/World.xml</link>
     <description>RSS feed for NYT World</description>
-    <lastBuildDate>Thu, 24 Dec 2026 15:23:58 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:46:40 GMT</lastBuildDate>
     
     <item>
       <title>The Chilean Mining Town Swallowed Up by Its Own Success</title>
@@ -25,9 +25,9 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On</title>
-      <link>https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html</link>
-      <pubDate>Thu, 24 Dec 2026 10:27:31 +0000</pubDate>
+      <title>Christmas Truce in Ukraine Mostly Holds, So Far</title>
+      <link>https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html</link>
+      <pubDate>Thu, 24 Dec 2026 18:10:23 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -45,7 +45,16 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>Suicide Bombing Kills at Least 21 at Funeral in Pakistan</title>
       <link>https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html</link>
-      <pubDate>Thu, 24 Dec 2026 15:05:28 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 17:44:40 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On</title>
+      <link>https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html</link>
+      <pubDate>Thu, 24 Dec 2026 15:47:46 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -91,9 +100,7 @@ Please enable JS and disable any ad blocker</description>
       <title>The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer</title>
       <link>https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html</link>
       <pubDate>Thu, 24 Dec 2026 10:00:21 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>Sean Cohan, a Brooklyn-born media executive, is betting that bold productions and Canadian pride can carry Crave through trade and streaming wars.</description>
     </item>
   
     <item>
@@ -118,17 +125,10 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff</title>
-      <link>https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html</link>
-      <pubDate>Wed, 23 Dec 2026 20:25:24 +0000</pubDate>
-      <description>The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.</description>
-    </item>
-  
-    <item>
-      <title>Giant Mosaic Is Unearthed at School Where Aristotle May Have Taught</title>
-      <link>https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html</link>
-      <pubDate>Thu, 24 Dec 2026 10:03:23 +0000</pubDate>
-      <description>The ancient artwork, depicting a garden of paradise, adorned the school in northern Greece where Aristotle is said to have tutored the boy who became Alexander the Great.</description>
+      <title>The Big Climate Stories You May Have Missed</title>
+      <link>https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html</link>
+      <pubDate>Thu, 24 Dec 2026 17:27:07 +0000</pubDate>
+      <description>Fracking wastewater, progression on fusion, corporate America’s broken climate pledges, and more news.</description>
     </item>
   
   </channel>

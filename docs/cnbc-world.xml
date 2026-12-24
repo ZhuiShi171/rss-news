@@ -4,7 +4,7 @@
     <title>CNBC World</title>
     <link>https://www.cnbc.com/id/100727362/device/rss/rss.html</link>
     <description>RSS feed for CNBC World</description>
-    <lastBuildDate>Thu, 24 Dec 2026 15:24:10 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:46:49 GMT</lastBuildDate>
     
     <item>
       <title>AI is accelerating cyberattacks — experts warn of even more damage in 2027</title>
@@ -18,6 +18,13 @@
       <link>https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html</link>
       <pubDate>Wed, 23 Dec 2026 22:12:49 GMT</pubDate>
       <description>The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.</description>
+    </item>
+  
+    <item>
+      <title>Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann</title>
+      <link>https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html</link>
+      <pubDate>Thu, 24 Dec 2026 16:34:28 GMT</pubDate>
+      <description>FirstMark Capital founder and partner Rick Heitzmann says he&apos;s aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.</description>
     </item>
   
     <item>
@@ -49,13 +56,6 @@
     </item>
   
     <item>
-      <title>SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits</title>
-      <link>https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html</link>
-      <pubDate>Wed, 23 Dec 2026 21:55:01 GMT</pubDate>
-      <description>SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk&apos;s company throttled speed limits for the service.</description>
-    </item>
-  
-    <item>
       <title>Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses</title>
       <link>https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html</link>
       <pubDate>Thu, 24 Dec 2026 13:43:10 GMT</pubDate>
@@ -67,6 +67,13 @@
       <link>https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html</link>
       <pubDate>Tue, 22 Dec 2026 23:45:21 GMT</pubDate>
       <description>Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.</description>
+    </item>
+  
+    <item>
+      <title>SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits</title>
+      <link>https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html</link>
+      <pubDate>Wed, 23 Dec 2026 21:55:01 GMT</pubDate>
+      <description>SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk&apos;s company throttled speed limits for the service.</description>
     </item>
   
     <item>
@@ -102,13 +109,6 @@
       <link>https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html</link>
       <pubDate>Wed, 23 Dec 2026 05:07:39 GMT</pubDate>
       <description>Japan&apos;s banking giants are making billion-dollar bets on India&apos;s growth as Western lenders cautiously eye expansion in the market.</description>
-    </item>
-  
-    <item>
-      <title>OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say</title>
-      <link>https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html</link>
-      <pubDate>Wed, 23 Dec 2026 04:45:19 GMT</pubDate>
-      <description>Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.</description>
     </item>
   
   </channel>
