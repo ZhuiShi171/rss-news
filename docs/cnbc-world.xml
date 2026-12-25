@@ -4,8 +4,15 @@
     <title>CNBC World</title>
     <link>https://www.cnbc.com/id/100727362/device/rss/rss.html</link>
     <description>RSS feed for CNBC World</description>
-    <lastBuildDate>Fri, 25 Dec 2026 07:53:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:27:18 GMT</lastBuildDate>
     
+    <item>
+      <title>AI is accelerating cyberattacks. The playbook looks familiar</title>
+      <link>https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html</link>
+      <pubDate>Fri, 25 Dec 2026 12:00:01 GMT</pubDate>
+      <description>Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.</description>
+    </item>
+  
     <item>
       <title>UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says</title>
       <link>https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html</link>
@@ -49,13 +56,6 @@
     </item>
   
     <item>
-      <title>Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker</title>
-      <link>https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html</link>
-      <pubDate>Wed, 23 Dec 2026 08:46:15 GMT</pubDate>
-      <description>The chip giant has been given the nickname the &quot;central bank of AI.&quot;</description>
-    </item>
-  
-    <item>
       <title>Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses</title>
       <link>https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html</link>
       <pubDate>Thu, 24 Dec 2026 13:43:10 GMT</pubDate>
@@ -67,6 +67,20 @@
       <link>https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html</link>
       <pubDate>Tue, 22 Dec 2026 23:45:21 GMT</pubDate>
       <description>Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.</description>
+    </item>
+  
+    <item>
+      <title>UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power</title>
+      <link>https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html</link>
+      <pubDate>Wed, 23 Dec 2026 16:40:33 GMT</pubDate>
+      <description>A UAE sheikh has exited his position in the Trump family&apos;s World Liberty Financial crypto venture before Democrats take over Congress.</description>
+    </item>
+  
+    <item>
+      <title>Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker</title>
+      <link>https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html</link>
+      <pubDate>Wed, 23 Dec 2026 08:46:15 GMT</pubDate>
+      <description>The chip giant has been given the nickname the &quot;central bank of AI.&quot;</description>
     </item>
   
     <item>
@@ -95,20 +109,6 @@
       <link>https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html</link>
       <pubDate>Thu, 24 Dec 2026 06:07:43 GMT</pubDate>
       <description>Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.</description>
-    </item>
-  
-    <item>
-      <title>12 anonymous executives predict the events that will shake up sports and media in 2027</title>
-      <link>https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html</link>
-      <pubDate>Thu, 24 Dec 2026 14:18:35 GMT</pubDate>
-      <description>12 anonymous media and sports executives each make one bold industry prediction for the new year.</description>
-    </item>
-  
-    <item>
-      <title>Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand</title>
-      <link>https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html</link>
-      <pubDate>Wed, 23 Dec 2026 21:02:02 GMT</pubDate>
-      <description>Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.</description>
     </item>
   
   </channel>
