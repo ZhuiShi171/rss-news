@@ -4,7 +4,7 @@
     <title>CNBC World</title>
     <link>https://www.cnbc.com/id/100727362/device/rss/rss.html</link>
     <description>RSS feed for CNBC World</description>
-    <lastBuildDate>Sat, 26 Dec 2026 06:58:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:00:16 GMT</lastBuildDate>
     
     <item>
       <title>AI is accelerating cyberattacks. The playbook looks familiar</title>
@@ -28,6 +28,20 @@
     </item>
   
     <item>
+      <title>Buffett&apos;s children remain in control at Berkshire... for now</title>
+      <link>https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html</link>
+      <pubDate>Sat, 26 Dec 2026 13:52:10 GMT</pubDate>
+      <description>The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders&apos; voting power.</description>
+    </item>
+  
+    <item>
+      <title>Copper faces a $332 billion mining investment gap even as prices slide</title>
+      <link>https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html</link>
+      <pubDate>Fri, 25 Dec 2026 02:26:05 GMT</pubDate>
+      <description>Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.</description>
+    </item>
+  
+    <item>
       <title>Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes</title>
       <link>https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html</link>
       <pubDate>Fri, 25 Dec 2026 01:00:01 GMT</pubDate>
@@ -42,20 +56,6 @@
     </item>
   
     <item>
-      <title>AI is accelerating cyberattacks — experts warn of even more damage in 2027</title>
-      <link>https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html</link>
-      <pubDate>Thu, 24 Dec 2026 06:00:02 GMT</pubDate>
-      <description>AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.</description>
-    </item>
-  
-    <item>
-      <title>Copper faces a $332 billion mining investment gap even as prices slide</title>
-      <link>https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html</link>
-      <pubDate>Fri, 25 Dec 2026 02:26:05 GMT</pubDate>
-      <description>Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.</description>
-    </item>
-  
-    <item>
       <title>Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses</title>
       <link>https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html</link>
       <pubDate>Thu, 24 Dec 2026 13:43:10 GMT</pubDate>
@@ -67,6 +67,13 @@
       <link>https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html</link>
       <pubDate>Tue, 22 Dec 2026 23:45:21 GMT</pubDate>
       <description>Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.</description>
+    </item>
+  
+    <item>
+      <title>AI is accelerating cyberattacks — experts warn of even more damage in 2027</title>
+      <link>https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html</link>
+      <pubDate>Thu, 24 Dec 2026 06:00:02 GMT</pubDate>
+      <description>AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.</description>
     </item>
   
     <item>
@@ -102,13 +109,6 @@
       <link>https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html</link>
       <pubDate>Wed, 23 Dec 2026 08:46:15 GMT</pubDate>
       <description>The chip giant has been given the nickname the &quot;central bank of AI.&quot;</description>
-    </item>
-  
-    <item>
-      <title>Treasury yields are little changed as investors weigh the level of inflation and the state of the economy</title>
-      <link>https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html</link>
-      <pubDate>Thu, 24 Dec 2026 18:05:01 GMT</pubDate>
-      <description>Treasury yields are little changed on Thursday as investors weigh the level of inflation and the state of the economy. Trading ends early for Christmas Eve.</description>
     </item>
   
   </channel>
