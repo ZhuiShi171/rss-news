@@ -4,12 +4,30 @@
     <title>NYT World</title>
     <link>https://rss.nytimes.com/services/xml/rss/nyt/World.xml</link>
     <description>RSS feed for NYT World</description>
-    <lastBuildDate>Sun, 27 Dec 2026 09:11:28 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 16:27:55 GMT</lastBuildDate>
     
     <item>
-      <title>In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache</title>
-      <link>https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html</link>
-      <pubDate>Sun, 27 Dec 2026 05:01:10 +0000</pubDate>
+      <title>How Ukraine Is Fighting Russia Around the World</title>
+      <link>https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html</link>
+      <pubDate>Sun, 27 Dec 2026 10:01:00 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration</title>
+      <link>https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html</link>
+      <pubDate>Sun, 27 Dec 2026 10:01:57 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>In Yemen, an Ancient Port City Girds for War</title>
+      <link>https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html</link>
+      <pubDate>Sun, 27 Dec 2026 13:35:15 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -27,7 +45,16 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>Pope Leo Is Still Sometimes Just Bob Prevost</title>
       <link>https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html</link>
-      <pubDate>Sun, 27 Dec 2026 05:01:17 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 05:01:18 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache</title>
+      <link>https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html</link>
+      <pubDate>Sun, 27 Dec 2026 05:01:10 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -73,34 +100,21 @@ Please enable JS and disable any ad blocker</description>
       <title>Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?</title>
       <link>https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html</link>
       <pubDate>Sat, 26 Dec 2026 05:01:09 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.</description>
     </item>
   
     <item>
       <title>In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow</title>
       <link>https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html</link>
       <pubDate>Sat, 26 Dec 2026 14:20:05 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.</description>
     </item>
   
     <item>
       <title>Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.</title>
       <link>https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html</link>
       <pubDate>Sat, 26 Dec 2026 15:33:20 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
-    </item>
-  
-    <item>
-      <title>Pakistan Shuts Down Al Jazeera’s Islamabad Bureau</title>
-      <link>https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html</link>
-      <pubDate>Sat, 26 Dec 2026 22:27:05 +0000</pubDate>
-      <description>Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.</description>
+      <description>Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.</description>
     </item>
   
     <item>
@@ -111,24 +125,10 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>At Least 19 Killed During Christmas Day Stampede in Nigeria</title>
-      <link>https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html</link>
-      <pubDate>Sat, 26 Dec 2026 15:45:54 +0000</pubDate>
-      <description>The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and holiday packages.</description>
-    </item>
-  
-    <item>
-      <title>Two Killed in Houthi Attack on Saudi Capital, Authorities Say</title>
-      <link>https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html</link>
-      <pubDate>Sat, 26 Dec 2026 20:45:09 +0000</pubDate>
-      <description>Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.</description>
-    </item>
-  
-    <item>
-      <title>Good Advice</title>
-      <link>https://www.nytimes.com/2026/12/26/briefing/good-advice.html</link>
-      <pubDate>Sat, 26 Dec 2026 11:11:41 +0000</pubDate>
-      <description>Today, we close out the year with words of wisdom from Morning readers.</description>
+      <title>Netanyahu-Led Unrest Poses Early Test for Israel’s New Government</title>
+      <link>https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html</link>
+      <pubDate>Sun, 27 Dec 2026 15:36:35 +0000</pubDate>
+      <description>Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.</description>
     </item>
   
   </channel>
