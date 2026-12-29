@@ -4,12 +4,12 @@
     <title>NYT World</title>
     <link>https://rss.nytimes.com/services/xml/rss/nyt/World.xml</link>
     <description>RSS feed for NYT World</description>
-    <lastBuildDate>Tue, 29 Dec 2026 17:41:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:03:12 GMT</lastBuildDate>
     
     <item>
-      <title>Live Updates: World Leaders Question U.S. Rationale in Cuba Attack</title>
+      <title>Live Updates: U.S. and Cuba Spar at U.N. Meeting</title>
       <link>https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump</link>
-      <pubDate>Tue, 29 Dec 2026 17:37:42 +0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 22:50:36 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -52,9 +52,9 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea</title>
-      <link>https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html</link>
-      <pubDate>Tue, 29 Dec 2026 10:01:46 +0000</pubDate>
+      <title>Putin Apologized For Missile Over Finland. Here’s What We Know</title>
+      <link>https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html</link>
+      <pubDate>Tue, 29 Dec 2026 19:39:46 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -63,7 +63,7 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>‘Sex Contracts’ Scandal Roils Colombia and Gustavo Petro</title>
       <link>https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html</link>
-      <pubDate>Tue, 29 Dec 2026 16:06:48 +0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 16:06:49 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -79,9 +79,18 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
+      <title>‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea</title>
+      <link>https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html</link>
+      <pubDate>Tue, 29 Dec 2026 10:01:46 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
       <title>U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts</title>
       <link>https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html</link>
-      <pubDate>Tue, 29 Dec 2026 16:11:41 +0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 21:17:53 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -91,9 +100,7 @@ Please enable JS and disable any ad blocker</description>
       <title>Hezbollah Has New Arms Smugglers. Here’s How We Met Them.</title>
       <link>https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html</link>
       <pubDate>Tue, 29 Dec 2026 13:56:48 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.</description>
     </item>
   
     <item>
@@ -111,24 +118,17 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy</title>
-      <link>https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html</link>
-      <pubDate>Tue, 29 Dec 2026 07:33:26 +0000</pubDate>
-      <description>On Monday, several right-wing American allies — joining left-wing critics — expressed concern over U.S. military action in Havana.</description>
+      <title>The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.</title>
+      <link>https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council</link>
+      <pubDate>Tue, 29 Dec 2026 22:45:09 +0000</pubDate>
+      <description></description>
     </item>
   
     <item>
-      <title>Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route</title>
-      <link>https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html</link>
-      <pubDate>Tue, 29 Dec 2026 17:31:00 +0000</pubDate>
-      <description>Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.</description>
-    </item>
-  
-    <item>
-      <title>How The New York Times Is Fact-Checking Trump on Cuba Strikes</title>
-      <link>https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html</link>
-      <pubDate>Tue, 29 Dec 2026 15:53:48 +0000</pubDate>
-      <description>Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.</description>
+      <title>Congress Plans to Vote Next Week on Halting Military Action in Cuba</title>
+      <link>https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html</link>
+      <pubDate>Tue, 29 Dec 2026 22:32:24 +0000</pubDate>
+      <description>Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.</description>
     </item>
   
   </channel>
