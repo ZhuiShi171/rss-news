@@ -4,21 +4,57 @@
     <title>NYT World</title>
     <link>https://rss.nytimes.com/services/xml/rss/nyt/World.xml</link>
     <description>RSS feed for NYT World</description>
-    <lastBuildDate>Wed, 30 Dec 2026 03:37:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:31:56 GMT</lastBuildDate>
     
     <item>
-      <title>Live Updates: U.S. and Cuba Spar at U.N. Meeting</title>
-      <link>https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump</link>
-      <pubDate>Wed, 30 Dec 2026 03:15:14 +0000</pubDate>
+      <title>Cuba’s Military Suffers From Fuel Shortages and Old Equipment</title>
+      <link>https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html</link>
+      <pubDate>Wed, 30 Dec 2026 05:01:06 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria</title>
-      <link>https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html</link>
-      <pubDate>Tue, 29 Dec 2026 15:51:46 +0000</pubDate>
+      <title>He Helped Beat Back Heroin but Worries About the Next Drug War</title>
+      <link>https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html</link>
+      <pubDate>Wed, 30 Dec 2026 10:16:19 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Russia Strikes Ukrainian Cities Hours Before a Truce, Again</title>
+      <link>https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html</link>
+      <pubDate>Wed, 30 Dec 2026 10:03:04 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>A Far-Right Ascent in France Casts a Shadow Over the European Project</title>
+      <link>https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html</link>
+      <pubDate>Wed, 30 Dec 2026 10:01:20 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles</title>
+      <link>https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html</link>
+      <pubDate>Wed, 30 Dec 2026 03:59:06 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse</title>
+      <link>https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.html</link>
+      <pubDate>Wed, 30 Dec 2026 10:00:07 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -36,7 +72,16 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>2026 Was a Year of Gold-Fueled Chaos</title>
       <link>https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html</link>
-      <pubDate>Tue, 29 Dec 2026 05:01:22 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 08:26:25 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria</title>
+      <link>https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html</link>
+      <pubDate>Tue, 29 Dec 2026 15:51:46 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -45,7 +90,7 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say</title>
       <link>https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html</link>
-      <pubDate>Tue, 29 Dec 2026 16:47:42 +0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 16:47:43 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -55,45 +100,21 @@ Please enable JS and disable any ad blocker</description>
       <title>Putin Apologized For Missile Over Finland. Here’s What We Know</title>
       <link>https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html</link>
       <pubDate>Tue, 29 Dec 2026 19:39:46 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.</description>
     </item>
   
     <item>
       <title>‘Sex Contracts’ Scandal Roils Colombia and Gustavo Petro</title>
       <link>https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html</link>
       <pubDate>Tue, 29 Dec 2026 16:06:49 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>Mr. Petro denied exchanging government jobs for sex. The accusations come as a new conservative government targets opposition figures and critical journalists.</description>
     </item>
   
     <item>
       <title>Trump’s Strike on Cuba Could Embolden China on Taiwan</title>
       <link>https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html</link>
       <pubDate>Tue, 29 Dec 2026 16:47:56 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
-    </item>
-  
-    <item>
-      <title>‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea</title>
-      <link>https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html</link>
-      <pubDate>Tue, 29 Dec 2026 10:01:46 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
-    </item>
-  
-    <item>
-      <title>U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts</title>
-      <link>https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html</link>
-      <pubDate>Tue, 29 Dec 2026 21:17:54 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.</description>
     </item>
   
     <item>
@@ -104,31 +125,10 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.</title>
-      <link>https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html</link>
-      <pubDate>Mon, 28 Dec 2026 22:39:54 +0000</pubDate>
-      <description>One of France’s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder.</description>
-    </item>
-  
-    <item>
-      <title>Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear</title>
-      <link>https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html</link>
-      <pubDate>Mon, 28 Dec 2026 22:15:01 +0000</pubDate>
-      <description>A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.</description>
-    </item>
-  
-    <item>
-      <title>He Was Injured in the Cuba Strike. He’s Feeling Better Now</title>
-      <link>https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html</link>
-      <pubDate>Wed, 30 Dec 2026 03:15:13 +0000</pubDate>
-      <description>The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and hospitalized for a day.</description>
-    </item>
-  
-    <item>
-      <title>U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders</title>
-      <link>https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html</link>
-      <pubDate>Wed, 30 Dec 2026 01:13:03 +0000</pubDate>
-      <description>The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.</description>
+      <title>Long Before Castro, Dictators Ruled Cuba</title>
+      <link>https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html</link>
+      <pubDate>Wed, 30 Dec 2026 03:58:54 +0000</pubDate>
+      <description>The U.S. strike on Cuba was celebrated by some Cuban Americans who recalled a time before the rise of the Communist government. Historians say those days were not great for many Cubans.</description>
     </item>
   
   </channel>
