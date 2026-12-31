@@ -4,12 +4,12 @@
     <title>NYT World</title>
     <link>https://rss.nytimes.com/services/xml/rss/nyt/World.xml</link>
     <description>RSS feed for NYT World</description>
-    <lastBuildDate>Thu, 31 Dec 2026 15:35:53 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:42:34 GMT</lastBuildDate>
     
     <item>
-      <title>The Year When Ukraine Went Back on the Offensive</title>
+      <title>Inside Ukraine’s Largest Counteroffensive of the Year</title>
       <link>https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html</link>
-      <pubDate>Thu, 31 Dec 2026 10:01:26 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 15:44:07 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -18,7 +18,25 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War</title>
       <link>https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html</link>
-      <pubDate>Thu, 31 Dec 2026 11:01:54 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 20:51:03 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Chancellor Friedrich Merz of Germany Delivers New Year’s Speech</title>
+      <link>https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html</link>
+      <pubDate>Thu, 31 Dec 2026 15:57:43 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel</title>
+      <link>https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html</link>
+      <pubDate>Thu, 31 Dec 2026 18:14:49 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -82,18 +100,14 @@ Please enable JS and disable any ad blocker</description>
       <title>FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv</title>
       <link>https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html</link>
       <pubDate>Wed, 30 Dec 2026 20:05:08 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.</description>
     </item>
   
     <item>
       <title>A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks</title>
       <link>https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html</link>
       <pubDate>Wed, 30 Dec 2026 22:31:23 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms.</description>
     </item>
   
     <item>
@@ -104,31 +118,17 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles</title>
-      <link>https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html</link>
-      <pubDate>Wed, 30 Dec 2026 19:59:42 +0000</pubDate>
-      <description>The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil.</description>
+      <title>Battered by U.S. Tariffs, Canada’s Auto Industry Faces a New Trade Threat</title>
+      <link>https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html</link>
+      <pubDate>Thu, 31 Dec 2026 21:36:18 +0000</pubDate>
+      <description>President Trump said he would double tariffs on Canadian-made cars and auto parts. If he carries through with the threat, some warn, it may stall industry on both sides of the border.</description>
     </item>
   
     <item>
-      <title>After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles</title>
-      <link>https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html</link>
-      <pubDate>Wed, 30 Dec 2026 21:25:28 +0000</pubDate>
-      <description>The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”</description>
-    </item>
-  
-    <item>
-      <title>Al Jazeera Journalist Killed in Strikes on Sudan Hotel</title>
-      <link>https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html</link>
-      <pubDate>Thu, 31 Dec 2026 12:21:41 +0000</pubDate>
-      <description>The cameraman Eltayib Hassan was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.</description>
-    </item>
-  
-    <item>
-      <title>Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead</title>
-      <link>https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html</link>
-      <pubDate>Thu, 31 Dec 2026 13:36:41 +0000</pubDate>
-      <description>At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.</description>
+      <title>Islamic State Militants Behead 34 Catholics in Mozambique</title>
+      <link>https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html</link>
+      <pubDate>Thu, 31 Dec 2026 21:10:22 +0000</pubDate>
+      <description>An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders.</description>
     </item>
   
   </channel>
