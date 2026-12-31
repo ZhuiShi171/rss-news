@@ -4,12 +4,26 @@
     <title>CNBC World</title>
     <link>https://www.cnbc.com/id/100727362/device/rss/rss.html</link>
     <description>RSS feed for CNBC World</description>
-    <lastBuildDate>Thu, 31 Dec 2026 07:02:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:36:02 GMT</lastBuildDate>
     
+    <item>
+      <title>Copper prices surge as Trump puts 15% tariff on refined product</title>
+      <link>https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html</link>
+      <pubDate>Thu, 31 Dec 2026 13:11:15 GMT</pubDate>
+      <description>Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.</description>
+    </item>
+  
+    <item>
+      <title>Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years</title>
+      <link>https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html</link>
+      <pubDate>Thu, 31 Dec 2026 15:12:39 GMT</pubDate>
+      <description>Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.</description>
+    </item>
+  
     <item>
       <title>China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says</title>
       <link>https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html</link>
-      <pubDate>Thu, 31 Dec 2026 05:39:43 GMT</pubDate>
+      <pubDate>Thu, 31 Dec 2026 14:38:59 GMT</pubDate>
       <description>China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.</description>
     </item>
   
@@ -21,10 +35,17 @@
     </item>
   
     <item>
-      <title>Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs</title>
-      <link>https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html</link>
-      <pubDate>Thu, 31 Dec 2026 06:00:01 GMT</pubDate>
-      <description>Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.</description>
+      <title>Wall Street&apos;s last test of 2026</title>
+      <link>https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html</link>
+      <pubDate>Thu, 31 Dec 2026 11:22:00 GMT</pubDate>
+      <description>The release of the Federal Reserve&apos;s December meeting minutes highlighted the hawkish stance of policymakers.</description>
+    </item>
+  
+    <item>
+      <title>10-year Treasury yield jumps above 5.1% as oil rallies on Iran report</title>
+      <link>https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html</link>
+      <pubDate>Thu, 31 Dec 2026 14:42:29 GMT</pubDate>
+      <description>The key benchmark for U.S. loans is set to end the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.</description>
     </item>
   
     <item>
@@ -35,17 +56,10 @@
     </item>
   
     <item>
-      <title>Google says the Gemini hack was material. It hasn’t said why</title>
-      <link>https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html</link>
-      <pubDate>Wed, 30 Dec 2026 18:24:15 GMT</pubDate>
-      <description>In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.</description>
-    </item>
-  
-    <item>
-      <title>Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk</title>
-      <link>https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html</link>
-      <pubDate>Thu, 31 Dec 2026 00:24:13 GMT</pubDate>
-      <description>Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.</description>
+      <title>China&apos;s lookalike cars are forcing Western automakers into a fight on two fronts</title>
+      <link>https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html</link>
+      <pubDate>Sun, 27 Dec 2026 06:00:01 GMT</pubDate>
+      <description>BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.</description>
     </item>
   
     <item>
@@ -63,10 +77,24 @@
     </item>
   
     <item>
-      <title>China&apos;s lookalike cars are forcing Western automakers into a fight on two fronts</title>
-      <link>https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html</link>
-      <pubDate>Sun, 27 Dec 2026 06:00:01 GMT</pubDate>
-      <description>BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.</description>
+      <title>Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs</title>
+      <link>https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html</link>
+      <pubDate>Thu, 31 Dec 2026 06:00:01 GMT</pubDate>
+      <description>Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.</description>
+    </item>
+  
+    <item>
+      <title>Google says the Gemini hack was material. It hasn’t said why</title>
+      <link>https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html</link>
+      <pubDate>Wed, 30 Dec 2026 18:24:15 GMT</pubDate>
+      <description>In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.</description>
+    </item>
+  
+    <item>
+      <title>Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk</title>
+      <link>https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html</link>
+      <pubDate>Thu, 31 Dec 2026 00:24:13 GMT</pubDate>
+      <description>Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.</description>
     </item>
   
     <item>
@@ -81,34 +109,6 @@
       <link>https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html</link>
       <pubDate>Wed, 30 Dec 2026 16:35:48 GMT</pubDate>
       <description>Havana&apos;s crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.</description>
-    </item>
-  
-    <item>
-      <title>Prediction market traders are split on rate outlook for 2027</title>
-      <link>https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html</link>
-      <pubDate>Wed, 30 Dec 2026 19:47:49 GMT</pubDate>
-      <description>Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.</description>
-    </item>
-  
-    <item>
-      <title>Claude Desktop privacy backlash tests Anthropic’s safety pitch</title>
-      <link>https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html</link>
-      <pubDate>Wed, 30 Dec 2026 10:31:09 GMT</pubDate>
-      <description>Anthropic&apos;s undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.</description>
-    </item>
-  
-    <item>
-      <title>The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000</title>
-      <link>https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html</link>
-      <pubDate>Wed, 30 Dec 2026 06:44:35 GMT</pubDate>
-      <description>Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.</description>
-    </item>
-  
-    <item>
-      <title>Restaurant bankruptcies hit record high in 2026</title>
-      <link>https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html</link>
-      <pubDate>Wed, 30 Dec 2026 17:39:28 GMT</pubDate>
-      <description>Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.</description>
     </item>
   
   </channel>
