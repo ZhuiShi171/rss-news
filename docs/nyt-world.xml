@@ -4,8 +4,26 @@
     <title>NYT World</title>
     <link>https://rss.nytimes.com/services/xml/rss/nyt/World.xml</link>
     <description>RSS feed for NYT World</description>
-    <lastBuildDate>Fri, 01 Jan 2027 02:25:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:00:29 GMT</lastBuildDate>
     
+    <item>
+      <title>What to Know About the UK’s New Smoking Ban, And Who It Affects</title>
+      <link>https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html</link>
+      <pubDate>Fri, 01 Jan 2027 05:01:05 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones</title>
+      <link>https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html</link>
+      <pubDate>Fri, 01 Jan 2027 00:21:34 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
     <item>
       <title>Inside Ukraine’s Largest Counteroffensive of the Year</title>
       <link>https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html</link>
@@ -82,18 +100,14 @@ Please enable JS and disable any ad blocker</description>
       <title>His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes</title>
       <link>https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html</link>
       <pubDate>Wed, 30 Dec 2026 12:55:52 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?</description>
     </item>
   
     <item>
       <title>Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce</title>
       <link>https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html</link>
       <pubDate>Wed, 30 Dec 2026 21:07:10 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.</description>
     </item>
   
     <item>
@@ -104,20 +118,6 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks</title>
-      <link>https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html</link>
-      <pubDate>Wed, 30 Dec 2026 22:31:23 +0000</pubDate>
-      <description>Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms.</description>
-    </item>
-  
-    <item>
-      <title>How a Far-Right President in France Would Deliver a New Kind of Shock to Europe</title>
-      <link>https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html</link>
-      <pubDate>Wed, 30 Dec 2026 12:31:35 +0000</pubDate>
-      <description>A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.</description>
-    </item>
-  
-    <item>
       <title>Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal</title>
       <link>https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html</link>
       <pubDate>Thu, 31 Dec 2026 23:33:45 +0000</pubDate>
@@ -125,10 +125,10 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones</title>
-      <link>https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html</link>
-      <pubDate>Fri, 01 Jan 2027 00:21:33 +0000</pubDate>
-      <description>Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.</description>
+      <title>Islamic State Militants Behead 34 Catholics in Mozambique</title>
+      <link>https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html</link>
+      <pubDate>Thu, 31 Dec 2026 21:10:22 +0000</pubDate>
+      <description>An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders.</description>
     </item>
   
   </channel>
