@@ -4,7 +4,7 @@
     <title>NYT World</title>
     <link>https://rss.nytimes.com/services/xml/rss/nyt/World.xml</link>
     <description>RSS feed for NYT World</description>
-    <lastBuildDate>Fri, 01 Jan 2027 18:23:49 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:56:51 GMT</lastBuildDate>
     
     <item>
       <title>From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon</title>
@@ -18,7 +18,7 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>Lebanon Says 24 Security Officers Hurt in Hezbollah Protests</title>
       <link>https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html</link>
-      <pubDate>Fri, 01 Jan 2027 16:39:28 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 18:40:55 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -27,7 +27,7 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them</title>
       <link>https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html</link>
-      <pubDate>Fri, 01 Jan 2027 16:06:53 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 20:25:15 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -36,7 +36,16 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>Israeli Strikes Kill 18 People in Gaza, Health Officials Say</title>
       <link>https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html</link>
-      <pubDate>Fri, 01 Jan 2027 18:04:27 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 23:38:05 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada</title>
+      <link>https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html</link>
+      <pubDate>Fri, 01 Jan 2027 21:28:26 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -54,7 +63,7 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace</title>
       <link>https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html</link>
-      <pubDate>Fri, 01 Jan 2027 12:17:11 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 22:47:27 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -81,7 +90,7 @@ Please enable JS and disable any ad blocker</description>
     <item>
       <title>Iran to Host Talks With Regional Powers as Trump Weighs Strikes</title>
       <link>https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html</link>
-      <pubDate>Fri, 01 Jan 2027 18:14:21 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 20:11:27 +0000</pubDate>
       <description>nytimes.com
 
 Please enable JS and disable any ad blocker</description>
@@ -91,15 +100,13 @@ Please enable JS and disable any ad blocker</description>
       <title>Cambodia Says It Arrested a North Korean Cyber Scammer</title>
       <link>https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html</link>
       <pubDate>Fri, 01 Jan 2027 10:41:08 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>North Korea has a vast network of cybercriminals operating around the world, but it is rare that any are caught by a foreign government.</description>
     </item>
   
     <item>
       <title>What to Know About the UK’s New Smoking Ban, And Who It Affects</title>
       <link>https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html</link>
-      <pubDate>Fri, 01 Jan 2027 05:01:05 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 19:13:58 +0000</pubDate>
       <description>Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.</description>
     </item>
   
@@ -118,17 +125,10 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War</title>
-      <link>https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html</link>
-      <pubDate>Thu, 31 Dec 2026 20:51:03 +0000</pubDate>
-      <description>An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.</description>
-    </item>
-  
-    <item>
-      <title>Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal</title>
-      <link>https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html</link>
-      <pubDate>Thu, 31 Dec 2026 23:33:45 +0000</pubDate>
-      <description>Ricardo Martinelli, who governed Panama from 2009 to 2014, was convicted in a case stemming from the Odebrecht corruption scandal.</description>
+      <title>Two top Senate Democrats say they were briefed by the Trump administration.</title>
+      <link>https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration</link>
+      <pubDate>Fri, 01 Jan 2027 23:50:44 +0000</pubDate>
+      <description></description>
     </item>
   
   </channel>

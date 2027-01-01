@@ -4,13 +4,20 @@
     <title>CNBC World</title>
     <link>https://www.cnbc.com/id/100727362/device/rss/rss.html</link>
     <description>RSS feed for CNBC World</description>
-    <lastBuildDate>Fri, 01 Jan 2027 18:24:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:57:04 GMT</lastBuildDate>
     
     <item>
       <title>Trump hikes Canada auto tariffs to 35%</title>
       <link>https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html</link>
       <pubDate>Thu, 31 Dec 2026 23:22:08 GMT</pubDate>
       <description>The White House said Trump&apos;s latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.</description>
+    </item>
+  
+    <item>
+      <title>UK withdraws embassy staff from Iran as Trump weighs major military strikes</title>
+      <link>https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html</link>
+      <pubDate>Fri, 01 Jan 2027 21:01:48 GMT</pubDate>
+      <description>President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.</description>
     </item>
   
     <item>
@@ -102,13 +109,6 @@
       <link>https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html</link>
       <pubDate>Thu, 31 Dec 2026 17:02:05 GMT</pubDate>
       <description>Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.</description>
-    </item>
-  
-    <item>
-      <title>Hassett says cyber risks have dropped even as NSA urges faster security upgrades</title>
-      <link>https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html</link>
-      <pubDate>Thu, 31 Dec 2026 17:37:44 GMT</pubDate>
-      <description>Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.</description>
     </item>
   
   </channel>
