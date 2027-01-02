@@ -4,8 +4,44 @@
     <title>NYT World</title>
     <link>https://rss.nytimes.com/services/xml/rss/nyt/World.xml</link>
     <description>RSS feed for NYT World</description>
-    <lastBuildDate>Sat, 02 Jan 2027 05:09:21 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:31:28 GMT</lastBuildDate>
     
+    <item>
+      <title>Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes</title>
+      <link>https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes</link>
+      <pubDate>Sat, 02 Jan 2027 12:28:53 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Canada Pushes a Pacific Oil Pipeline. Coastal Communities Push Back.</title>
+      <link>https://www.nytimes.com/2027/01/02/world/canada/carney-oil-pipeline-indigenous-opposition.html</link>
+      <pubDate>Sat, 02 Jan 2027 10:00:18 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>India’s Darjeeling Tea Faces an Uncertain Future</title>
+      <link>https://www.nytimes.com/2027/01/02/world/asia/india-darjeeling-tea-climate.html</link>
+      <pubDate>Sat, 02 Jan 2027 10:00:39 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Turkish Investment Funds Collapse Creates a Headache for Erdogan</title>
+      <link>https://www.nytimes.com/2027/01/02/world/europe/16int-turkey-invest-tera-erdogan.html</link>
+      <pubDate>Sat, 02 Jan 2027 10:00:50 +0000</pubDate>
+      <description>nytimes.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
     <item>
       <title>From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon</title>
       <link>https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html</link>
@@ -64,71 +100,35 @@ Please enable JS and disable any ad blocker</description>
       <title>As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace</title>
       <link>https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html</link>
       <pubDate>Fri, 01 Jan 2027 22:47:27 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”</description>
     </item>
   
     <item>
       <title>Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump</title>
       <link>https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html</link>
       <pubDate>Fri, 01 Jan 2027 10:02:06 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.</description>
     </item>
   
     <item>
       <title>How Israeli Settlers and Soccer ‘Ultras’ Are Stoking Violent Protests</title>
       <link>https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html</link>
       <pubDate>Fri, 01 Jan 2027 09:59:03 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>For three straight weeks, large demonstrations in Israel against the new government have descended into riots, with attacks on Arabs and clashes with the police.</description>
     </item>
   
     <item>
       <title>Iran to Host Talks With Regional Powers as Trump Weighs Strikes</title>
       <link>https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html</link>
       <pubDate>Fri, 01 Jan 2027 20:11:27 +0000</pubDate>
-      <description>nytimes.com
-
-Please enable JS and disable any ad blocker</description>
+      <description>The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.</description>
     </item>
   
     <item>
-      <title>Cambodia Says It Arrested a North Korean Cyber Scammer</title>
-      <link>https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html</link>
-      <pubDate>Fri, 01 Jan 2027 10:41:08 +0000</pubDate>
-      <description>North Korea has a vast network of cybercriminals operating around the world, but it is rare that any are caught by a foreign government.</description>
-    </item>
-  
-    <item>
-      <title>What to Know About the UK’s New Smoking Ban, And Who It Affects</title>
-      <link>https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html</link>
-      <pubDate>Fri, 01 Jan 2027 19:13:58 +0000</pubDate>
-      <description>Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.</description>
-    </item>
-  
-    <item>
-      <title>Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones</title>
-      <link>https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html</link>
-      <pubDate>Fri, 01 Jan 2027 00:21:34 +0000</pubDate>
-      <description>Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.</description>
-    </item>
-  
-    <item>
-      <title>Inside Ukraine’s Largest Counteroffensive of the Year</title>
-      <link>https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html</link>
-      <pubDate>Sat, 02 Jan 2027 01:53:31 +0000</pubDate>
-      <description>Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.</description>
-    </item>
-  
-    <item>
-      <title>What I Saw at the Cuban Site Bombed by the U.S.</title>
-      <link>https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html</link>
-      <pubDate>Sat, 02 Jan 2027 04:18:09 +0000</pubDate>
-      <description>Our reporter Jack Nicas visited the Cuban military complex hit by U.S. bombs. Here’s what he saw on the tour arranged by the Cuban military.</description>
+      <title>What to know about some of Iran’s nuclear sites.</title>
+      <link>https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan</link>
+      <pubDate>Sat, 02 Jan 2027 12:15:47 +0000</pubDate>
+      <description></description>
     </item>
   
   </channel>

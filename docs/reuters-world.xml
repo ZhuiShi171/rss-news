@@ -4,30 +4,75 @@
     <title>Reuters World</title>
     <link>https://feed.quanwenrss.com/feed/reuters-world.xml</link>
     <description>RSS feed for Reuters World</description>
-    <lastBuildDate>Sat, 02 Jan 2027 05:09:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:31:40 GMT</lastBuildDate>
     
     <item>
-      <title>US, Israel launch airstrikes against Iran in major escalation of conflict</title>
+      <title>US, Israel strike Iran in major escalation of 10-month-old war</title>
       <link>https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/</link>
-      <pubDate>Sat, 02 Jan 2027 04:08:54 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 11:05:23 +0000</pubDate>
       <description>reuters.com
 
 Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>Attacks raise question over fate of Iran’s new supreme leader</title>
+      <title>US-Israeli attacks raise question over fate of Iran’s new supreme leader</title>
       <link>https://www.reuters.com/world/middle-east/us-israel-attacks-raise-question-over-fate-irans-new-supreme-leader-2027-01-02/</link>
-      <pubDate>Sat, 02 Jan 2027 03:19:15 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 08:23:20 +0000</pubDate>
       <description>reuters.com
 
 Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>US chip curbs on China set to become law, risking renewed trade tensions</title>
+      <title>Iran&amp;#39;s effort to weaponize fentanyl started after February US-Israeli attacks, sources say</title>
+      <link>https://www.reuters.com/world/middle-east/irans-effort-weaponize-fentanyl-started-after-february-us-israeli-attacks-2027-01-02/</link>
+      <pubDate>Sat, 02 Jan 2027 04:59:34 +0000</pubDate>
+      <description>reuters.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>With strikes on Cuba and Iran Trump looks past risks to his legacy</title>
+      <link>https://www.reuters.com/world/us/with-strikes-cuba-iran-trump-looks-past-risks-his-legacy-2027-01-02/</link>
+      <pubDate>Sat, 02 Jan 2027 09:14:16 +0000</pubDate>
+      <description>reuters.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Trump&amp;#39;s new Iran strikes test Democrats&amp;#39; power to rein in his military ambitions</title>
+      <link>https://www.reuters.com/legal/government/trumps-new-iran-strikes-test-democrats-power-rein-his-military-ambitions-2027-01-02/</link>
+      <pubDate>Sat, 02 Jan 2027 11:04:59 +0000</pubDate>
+      <description>reuters.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>US restricts China&amp;#39;s access to AI chips following Nvidia scandal</title>
       <link>https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/</link>
-      <pubDate>Fri, 01 Jan 2027 22:45:17 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 05:49:06 +0000</pubDate>
+      <description>reuters.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>Taiwan vice president visited Austria in rare &amp;#39;cultural diplomacy&amp;#39; trip</title>
+      <link>https://www.reuters.com/world/china/taiwan-vice-president-made-rare-visit-austria-senior-official-2027-01-02/</link>
+      <pubDate>Sat, 02 Jan 2027 10:38:51 +0000</pubDate>
+      <description>reuters.com
+
+Please enable JS and disable any ad blocker</description>
+    </item>
+  
+    <item>
+      <title>UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility</title>
+      <link>https://www.reuters.com/world/middle-east/un-watchdog-iaea-seeks-nuclear-safety-information-iran-2027-01-02/</link>
+      <pubDate>Sat, 02 Jan 2027 07:58:45 +0000</pubDate>
       <description>reuters.com
 
 Please enable JS and disable any ad blocker</description>
@@ -43,54 +88,9 @@ Please enable JS and disable any ad blocker</description>
     </item>
   
     <item>
-      <title>North Korean economy supported by Russia and China ties, but gains are uneven</title>
-      <link>https://www.reuters.com/markets/europe/north-korean-economy-supported-by-russia-china-ties-gains-are-uneven-2027-01-02/</link>
-      <pubDate>Sat, 02 Jan 2027 01:14:45 +0000</pubDate>
-      <description>reuters.com
-
-Please enable JS and disable any ad blocker</description>
-    </item>
-  
-    <item>
-      <title>Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot</title>
-      <link>https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/</link>
-      <pubDate>Fri, 01 Jan 2027 18:20:27 +0000</pubDate>
-      <description>reuters.com
-
-Please enable JS and disable any ad blocker</description>
-    </item>
-  
-    <item>
-      <title>Taiwan vice president made rare visit to Austria, official says</title>
-      <link>https://www.reuters.com/world/china/taiwan-vice-president-made-rare-visit-austria-senior-official-2027-01-02/</link>
-      <pubDate>Sat, 02 Jan 2027 02:06:02 +0000</pubDate>
-      <description>reuters.com
-
-Please enable JS and disable any ad blocker</description>
-    </item>
-  
-    <item>
-      <title>Britain becomes first in Europe to enforce generational tobacco sales ban</title>
-      <link>https://www.reuters.com/business/healthcare-pharmaceuticals/britain-becomes-first-europe-enforce-generational-tobacco-sales-ban-2027-01-01/</link>
-      <pubDate>Fri, 01 Jan 2027 15:05:15 +0000</pubDate>
-      <description>reuters.com
-
-Please enable JS and disable any ad blocker</description>
-    </item>
-  
-    <item>
-      <title>Russia, Ukraine accuse each other of thousands of violations before New Year truce expires</title>
-      <link>https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/</link>
-      <pubDate>Fri, 01 Jan 2027 22:42:59 +0000</pubDate>
-      <description>reuters.com
-
-Please enable JS and disable any ad blocker</description>
-    </item>
-  
-    <item>
-      <title>Historic election gains put new faces in power as Congress convenes</title>
-      <link>https://www.reuters.com/world/us/historic-election-gains-put-new-faces-power-congress-convenes-2027-01-01/</link>
-      <pubDate>Fri, 01 Jan 2027 20:32:35 +0000</pubDate>
+      <title>US intelligence chiefs say Iran accelerating chemical weapons development</title>
+      <link>https://www.reuters.com/world/middle-east/us-intelligence-chiefs-say-iran-accelerating-chemical-weapons-development-2027-01-02/</link>
+      <pubDate>Sat, 02 Jan 2027 07:55:38 +0000</pubDate>
       <description>reuters.com
 
 Please enable JS and disable any ad blocker</description>
